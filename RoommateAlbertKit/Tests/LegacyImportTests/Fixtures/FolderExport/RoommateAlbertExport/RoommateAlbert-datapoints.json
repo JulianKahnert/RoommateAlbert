@@ -1,0 +1,65 @@
+[
+  {
+    "comment" : "",
+    "consumptionType" : "electricity",
+    "date" : 694252800,
+    "id" : "D0000001-0000-4000-8000-000000000001",
+    "value" : 1000.5
+  },
+  {
+    "comment" : "",
+    "consumptionType" : "electricity",
+    "date" : 696931200.25,
+    "id" : "D0000001-0000-4000-8000-000000000002",
+    "value" : 1100.25
+  },
+  {
+    "comment" : "Foto unscharf",
+    "consumptionType" : "electricity",
+    "date" : 699350400,
+    "id" : "D0000001-0000-4000-8000-000000000003",
+    "value" : 1200.75
+  },
+  {
+    "comment" : "neuer Zähler?",
+    "consumptionType" : "electricity",
+    "date" : 702028800,
+    "id" : "D0000001-0000-4000-8000-000000000004",
+    "value" : 20.5
+  },
+  {
+    "comment" : "",
+    "consumptionType" : "water",
+    "date" : 694252800,
+    "id" : "D0000001-0000-4000-8000-000000000005",
+    "value" : 100.123
+  },
+  {
+    "comment" : "Ablesung, nachgetragen",
+    "consumptionType" : "water",
+    "date" : 696931200,
+    "id" : "D0000001-0000-4000-8000-000000000006",
+    "value" : 105.5
+  },
+  {
+    "comment" : "",
+    "consumptionType" : "Heizung",
+    "date" : 695476800,
+    "id" : "D0000001-0000-4000-8000-000000000007",
+    "value" : 5000
+  },
+  {
+    "comment" : "",
+    "consumptionType" : "water",
+    "date" : 698140800,
+    "id" : "D0000001-0000-4000-8000-000000000008",
+    "value" : 10.75
+  },
+  {
+    "comment" : "",
+    "consumptionType" : "water",
+    "date" : 699350400,
+    "id" : "D0000001-0000-4000-8000-000000000009",
+    "value" : 110.25
+  }
+]

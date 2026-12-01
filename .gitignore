@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Xcode / SwiftPM
+.build/
+.swiftpm/
+xcuserdata/
+DerivedData/
+
+# inspector session binding (config.json, .env)
+.inspector/

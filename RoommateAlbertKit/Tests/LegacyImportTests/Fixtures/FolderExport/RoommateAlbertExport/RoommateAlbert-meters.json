@@ -1,0 +1,30 @@
+[
+  {
+    "color" : "yellow",
+    "comment" : "Cellar",
+    "consumptionType" : "electricity",
+    "id" : "0B4E5C2A-9D1F-4E57-8A3B-1C2D3E4F5A61",
+    "location" : {
+      "latitude" : 52.5,
+      "longitude" : 13.4
+    },
+    "symbol" : "bolt",
+    "unit" : "kwh"
+  },
+  {
+    "color" : "blue",
+    "comment" : "",
+    "consumptionType" : "water",
+    "id" : "0B4E5C2A-9D1F-4E57-8A3B-1C2D3E4F5A62",
+    "symbol" : "drop",
+    "unit" : "m3"
+  },
+  {
+    "color" : "red",
+    "comment" : "",
+    "consumptionType" : "Heizung",
+    "id" : "0B4E5C2A-9D1F-4E57-8A3B-1C2D3E4F5A63",
+    "symbol" : "sun.max",
+    "unit" : "kwh"
+  }
+]

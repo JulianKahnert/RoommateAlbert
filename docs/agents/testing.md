@@ -1,0 +1,13 @@
+# Testing: snapshots and example photos
+
+The commands are in the table under "Commands" in `CLAUDE.md`; this page holds what each of them needs to pass.
+
+## Snapshot references
+
+The snapshot references were recorded on 2026-11-01 with Xcode 27.2 (27B48) on an iPhone 17 simulator with iOS 27.2, instance `2C89EDD7-4089-40FD-9B71-8739AEF19EB5`, where all 53 references pass. Another Xcode, device or iOS version renders differently; re-record deliberately and commit the new PNGs in the same change. Even the same triple on a second simulator instance can differ on glyph edges, so verify and record on that instance, passing `id=<UDID>` as the destination. To re-record, set the suite's trait in `SnapshotSupport.swift` to `.snapshots(record: .all)` for one run and back to `.missing`. CI does not run snapshots yet.
+
+## Example photos and toolchain gates
+
+Tests that need real meter photos read the folder in `ROOMMATE_EXAMPLE_IMAGES` and are skipped without it. The folder lives in the maintainer's private notes, never in the repo. Its `labels.csv` has the columns `file,serial,register,reading,decimals,value,note`: `reading` holds the display's characters as seen, `?` for an illegible one, the decimal mark optional, and `decimals` says how many of them stand after the decimal mark (`0004` with `3` is 0.004); a row whose photo shows no current reading, such as a water meter's billing-date value, leaves `value` empty and stays out of the history, while its reading still places the display for calibrate's learned spot; every row is checked by hand, and label-dependent tests and metrics count every row with a serial (`none` marks a photo without a meter). A second folder next to it, `fotos-zweites-gebaeude/` (54 photos of 36 meters in another building, one or two per meter), measures what a new meter gets: almost every photo is read without a learned spot.
+
+The Evaluations suite (`PhotoMatchingEvaluationTests`) needs Xcode 27 and macOS or iOS 27; older toolchains compile it out. Reading displays with the on-device language model needs macOS or iOS 27 with Apple Intelligence; without it `readDisplay` answers `nil`, the value comes from text recognition alone, and the model's test in `VisionRecognizerTests` is skipped. The three text recognition tests there probe Vision once and are skipped where its text model cannot be compiled (`e5rt_e5_compiler_compile call failed`), as on GitHub's macOS runners since 2026-10-15; any other error still fails them. A toolchain older than Xcode 27 (Swift 6.4) compiles the model's reading and the picker's search field out behind `#if compiler(>=6.4)`, because their APIs came with the iOS 27 SDK; CI selects Xcode 27 when its image has one.

@@ -1,0 +1,96 @@
+# Renovate bumps the pins in Package.swift but cannot regenerate Package.resolved. This job writes
+# it with Xcode Cloud's toolchain and builds against it first, so a broken update fails here.
+name: Update Package.resolved on Renovate branches
+
+on:
+  push:
+    branches:
+      - "renovate/**"
+
+# Renovate force-pushes rebases; a superseded run is spent on a dead commit.
+
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  resolve:
+    # Point-Free manifests pick swift-issue-reporting only from Swift 6.4 on; an older toolchain
+    # resolves xctest-dynamic-overlay, which Xcode Cloud rejects as out of date.
+    runs-on: macos-26
+    # A hung xcodebuild would otherwise run for the 360-minute default.
+    timeout-minutes: 60
+    permissions:
+      contents: write
+      statuses: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Select Xcode 27
+        run: |
+          xcode=$(ls -d /Applications/Xcode_27*.app 2>/dev/null | sort -V | tail -n 1)
+          if [ -z "$xcode" ]; then echo "::error::No Xcode 27 on this runner image"; exit 1; fi
+          sudo xcode-select -s "$xcode"
+          xcodebuild -version
+
+      # A kept pin stays behind when a bumped package switches its own dependencies.
+      - name: Delete Package.resolved
+        run: rm -f RoommateAlbertKit/Package.resolved
+
+      # With no kit file, Xcode 27.0 writes the project's copy; it reads the kit's whenever one
+      # exists, and only that one is tracked (with the `inspector` pin, see CLAUDE.md).
+      - name: Resolve package dependencies
+        run: |
+          xcodebuild -resolvePackageDependencies \
+            -project App/RoommateAlbert.xcodeproj -scheme RoommateAlbert -skipMacroValidation
+          mv App/RoommateAlbert.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved \
+            RoommateAlbertKit/Package.resolved
+
+      - name: Approve macros
+        run: cd App/ci_scripts && bash ci_post_clone.sh
+
+      - name: Resolve like Xcode Cloud
+        run: |
+          xcodebuild -resolvePackageDependencies -disableAutomaticPackageResolution \
+            -project App/RoommateAlbert.xcodeproj -scheme RoommateAlbert
+
+      - name: Build like Xcode Cloud
+        run: |
+          xcodebuild build -disableAutomaticPackageResolution \
+            -project App/RoommateAlbert.xcodeproj -scheme RoommateAlbert \
+            -destination 'generic/platform=iOS' -configuration Debug CODE_SIGNING_ALLOWED=NO
+
+      # Last on purpose: a failure above leaves Renovate's commit as the PR head, with a red check.
+      - name: Commit if it changed
+        id: commit
+        run: |
+          files=(
+            RoommateAlbertKit/Package.resolved
+          )
+          git add "${files[@]}"
+          if git diff --cached --quiet; then
+            echo "Package.resolved already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update Package.resolved"
+          git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      # A push with GITHUB_TOKEN starts no workflow, so without this the new head shows no check.
+      # Never name it after a required check (BuildAndTest, SwiftLint): it would pass a ruleset untested.
+      - name: Report the new head
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/statuses/$(git rev-parse HEAD)" \
+            -f state=success -f context=renovate-resolve \
+            -f description="Resolved and built with the runner's Xcode" \
+            -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"

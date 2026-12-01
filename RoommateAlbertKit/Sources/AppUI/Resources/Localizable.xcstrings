@@ -1,0 +1,5155 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "“%@” is created with this device, its readings and photos. The tariffs stay with “%@”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%1$@“ entsteht mit diesem Gerät, seinen Ständen und Fotos. Die Tarife bleiben bei „%2$@“."
+          }
+        }
+      }
+    },
+    "“%@” is deleted after its devices, readings, photos and tariffs move to “%@”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%1$@“ wird gelöscht, nachdem seine Geräte, Stände, Fotos und Tarife zu „%2$@“ gewandert sind."
+          }
+        }
+      }
+    },
+    "“Import Backup” takes a backup of this version and adds what is missing here. “Choose File or Folder” takes a JSON backup, an export folder or its RoommateAlbert-datapoints.json, a CSV export, or private.sqlite of the previous version." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„Backup importieren“ nimmt ein Backup dieser Version und ergänzt, was hier fehlt. „Datei oder Ordner wählen“ nimmt ein JSON-Backup, einen Exportordner oder seine RoommateAlbert-datapoints.json, einen CSV-Export oder die private.sqlite der vorherigen Version."
+          }
+        }
+      }
+    },
+    "/ month" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "/ Monat"
+          }
+        }
+      }
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ 2" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 2"
+          }
+        }
+      }
+    },
+    "%@ credit per %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ Vergütung pro %2$@"
+          }
+        }
+      }
+    },
+    "%@ free" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ kostenlos"
+          }
+        }
+      }
+    },
+    "%@ per %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ pro %2$@"
+          }
+        }
+      }
+    },
+    "%@ per day" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ pro Tag"
+          }
+        }
+      }
+    },
+    "%@ to %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ bis %2$@"
+          }
+        }
+      }
+    },
+    "%@: %@ credit per %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$@ Vergütung pro %3$@"
+          }
+        }
+      }
+    },
+    "%@: %@ per %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$@ pro %3$@"
+          }
+        }
+      }
+    },
+    "%@: no price" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: kein Preis"
+          }
+        }
+      }
+    },
+    "%lld changes from iCloud not here yet" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Änderung aus iCloud ist noch nicht hier"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Änderungen aus iCloud sind noch nicht hier"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld change from iCloud not here yet"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld changes from iCloud not here yet"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld changes not in iCloud yet" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Änderung noch nicht in iCloud"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Änderungen noch nicht in iCloud"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld change not in iCloud yet"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld changes not in iCloud yet"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld not in iCloud yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld noch nicht in iCloud"
+          }
+        }
+      }
+    },
+    "%lld not on this device yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld noch nicht auf diesem Gerät"
+          }
+        }
+      }
+    },
+    "%lld photos already belong to a reading." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Foto gehört schon zu einem Stand."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Fotos gehören schon zu einem Stand."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld photo already belongs to a reading."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld photos already belong to a reading."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld photos are already waiting for review." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Foto wartet schon auf die Prüfung."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Fotos warten schon auf die Prüfung."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld photo is already waiting for review."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld photos are already waiting for review."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld photos could not be opened." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Foto konnte nicht geöffnet werden."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Fotos konnten nicht geöffnet werden."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld photo could not be opened."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld photos could not be opened."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld photos could not be read. The next search tries them again." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Foto konnte nicht gelesen werden. Die nächste Suche versucht es erneut."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Fotos konnten nicht gelesen werden. Die nächste Suche versucht es erneut."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld photo could not be read. The next search tries it again."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld photos could not be read. The next search tries them again."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld photos have no capture date and were skipped. Screenshots and pictures from messengers often lack one." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Foto hat kein Aufnahmedatum und wurde übersprungen. Bildschirmfotos und Bilder aus Messengern haben oft keins."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Fotos haben kein Aufnahmedatum und wurden übersprungen. Bildschirmfotos und Bilder aus Messengern haben oft keins."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld photo has no capture date and was skipped. Screenshots and pictures from messengers often lack one."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld photos have no capture date and were skipped. Screenshots and pictures from messengers often lack one."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld photos show a meter with the number %@, probably a new one." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld Fotos zeigen einen Zähler mit der Nummer %2$@, vermutlich einen neuen."
+          }
+        }
+      }
+    },
+    "%lld photos show a meter with the number %@, probably the one before the current one." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld Fotos zeigen einen Zähler mit der Nummer %2$@, vermutlich den vor dem aktuellen."
+          }
+        }
+      }
+    },
+    "%lld photos show another meter, probably a new one." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Fotos zeigen einen anderen Zähler, vermutlich einen neuen."
+          }
+        }
+      }
+    },
+    "%lld photos show another meter, probably the one before the current one." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Fotos zeigen einen anderen Zähler, vermutlich den vor dem aktuellen."
+          }
+        }
+      }
+    },
+    "%lld Questions" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Frage"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Fragen"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Question"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Questions"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld readings are deleted with the meter." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Stand wird mit dem Zähler gelöscht."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Stände werden mit dem Zähler gelöscht."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld reading is deleted with the meter."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld readings are deleted with the meter."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld readings of this device keep their digits, so their values change by a factor of 1,000. Consumption and costs change with them. Check the meter's tariffs." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Stand dieses Geräts behält seine Ziffern, sein Wert ändert sich also um den Faktor 1.000. Verbrauch und Kosten ändern sich mit. Prüfe die Tarife des Zählers."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Stände dieses Geräts behalten ihre Ziffern, ihre Werte ändern sich also um den Faktor 1.000. Verbrauch und Kosten ändern sich mit. Prüfe die Tarife des Zählers."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld reading of this device keeps its digits, so its value changes by a factor of 1,000. Consumption and costs change with it. Check the meter's tariffs."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld readings of this device keep their digits, so their values change by a factor of 1,000. Consumption and costs change with them. Check the meter's tariffs."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld readings of this register are deleted when you save." : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Stand dieses Zählwerks wird beim Sichern gelöscht."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Stände dieses Zählwerks werden beim Sichern gelöscht."
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld reading of this register is deleted when you save."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld readings of this register are deleted when you save."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld readings, %lld photos and %lld suggestions from after the replacement move to the new meter." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Ablesungen, %lld Fotos und %lld Vorschläge nach dem Wechsel gehen an den neuen Zähler."
+          }
+        }
+      }
+    },
+    "%lld readings, %lld photos and %lld suggestions from before the replacement move to the old meter." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Ablesungen, %lld Fotos und %lld Vorschläge vor dem Wechsel gehen an den alten Zähler."
+          }
+        }
+      }
+    },
+    "%lld to Review · %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld zu prüfen · %@"
+          }
+        }
+      }
+    },
+    "A backup holds all meters, readings, tariffs and photos. Import › Files brings one back in." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Backup enthält alle Zähler, Stände, Tarife und Fotos. Unter Import › Dateien holst du es zurück."
+          }
+        }
+      }
+    },
+    "A changed date moves readings between devices, and a changed display unit rescales this device's readings. Save the date change first, then change the display unit." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein geändertes Datum verschiebt Stände zwischen Geräten, eine geänderte Anzeigeeinheit rechnet die Stände dieses Geräts um. Sichere zuerst die Datumsänderung und stelle dann die Anzeigeeinheit um."
+          }
+        }
+      }
+    },
+    "A changed number corrects this device. If another meter hangs there now, record a meter replacement." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine geänderte Nummer korrigiert dieses Gerät. Hängt jetzt ein anderer Zähler, trag einen Zählerwechsel ein."
+          }
+        }
+      }
+    },
+    "A feed-in credit is paid for every %@ the register counts and lowers the costs." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für jede %@, die das Zählwerk zählt, gibt es die Vergütung; sie senkt die Kosten."
+          }
+        }
+      }
+    },
+    "A meter with day and night tariff has two registers, HT and NT." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Zähler mit Tag- und Nachttarif hat zwei Zählwerke, HT und NT."
+          }
+        }
+      }
+    },
+    "A meter with day and night tariff has two registers, HT and NT. Swipe a register to remove it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Zähler mit Tag- und Nachttarif hat zwei Zählwerke, HT und NT. Zum Entfernen ein Zählwerk zur Seite wischen."
+          }
+        }
+      }
+    },
+    "A photo shows a meter with the number %@, probably a new one." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Foto zeigt einen Zähler mit der Nummer %@, vermutlich einen neuen."
+          }
+        }
+      }
+    },
+    "A photo shows a meter with the number %@, probably the one before the current one." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Foto zeigt einen Zähler mit der Nummer %@, vermutlich den vor dem aktuellen."
+          }
+        }
+      }
+    },
+    "A photo shows another meter, probably a new one." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Foto zeigt einen anderen Zähler, vermutlich einen neuen."
+          }
+        }
+      }
+    },
+    "A photo shows another meter, probably the one before the current one." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Foto zeigt einen anderen Zähler, vermutlich den vor dem aktuellen."
+          }
+        }
+      }
+    },
+    "A reading of this device is too large to count in MWh. Correct it first, then change the display unit." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Stand dieses Geräts ist zu groß, um in MWh zu zählen. Korrigiere ihn zuerst und stelle dann die Anzeigeeinheit um."
+          }
+        }
+      }
+    },
+    "A replacement lies after %@, when the current meter was installed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Wechsel liegt nach dem %@, als der aktuelle Zähler eingebaut wurde."
+          }
+        }
+      }
+    },
+    "A single low reading between two higher ones is taken for a typo and left out with its photo." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein einzelner niedriger Stand zwischen zwei höheren gilt als Tippfehler und bleibt samt Foto draußen."
+          }
+        }
+      }
+    },
+    "A tap fills in the number, date, photo and readings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Tipp übernimmt Nummer, Datum, Foto und Stände."
+          }
+        }
+      }
+    },
+    "A tap fills in the type, number, digits and photo." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Tipp übernimmt Art, Nummer, Stellen und Foto."
+          }
+        }
+      }
+    },
+    "A tap on an entry opens it with its photo." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Tipp auf einen Eintrag öffnet ihn mit seinem Foto."
+          }
+        }
+      }
+    },
+    "A tariff applies from its start until the next one starts. Statistics shows what the consumption costs." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Tarif gilt ab seinem Beginn, bis der nächste beginnt. Die Statistik zeigt, was der Verbrauch kostet."
+          }
+        }
+      }
+    },
+    "A tariff is left out where the meter's own tariffs already apply; old ones only fill the time before them." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Tarif bleibt draußen, wo schon die eigenen Tarife des Zählers gelten; alte füllen nur die Zeit davor."
+          }
+        }
+      }
+    },
+    "A tariff of a meter removed in the previous version is left out." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Tarif eines Zählers, der in der vorherigen Version entfernt wurde, bleibt draußen."
+          }
+        }
+      }
+    },
+    "A tariff waits while no meter of its type exists: import the export with the readings, then this one again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Tarif wartet, solange es keinen Zähler seiner Art gibt: Importiere zuerst den Export mit den Ständen, dann diesen noch einmal."
+          }
+        }
+      }
+    },
+    "A tariff with a negative price, or one above 100,000, is left out." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Tarif mit einem negativen Preis oder einem über 100.000 bleibt draußen."
+          }
+        }
+      }
+    },
+    "About" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über"
+          }
+        }
+      }
+    },
+    "Add" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hinzufügen"
+          }
+        }
+      }
+    },
+    "Add a meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler hinzufügen"
+          }
+        }
+      }
+    },
+    "Add a meter with a photo, and readings in new photos of it are found for you." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lege einen Zähler mit Foto an, dann findet die App seine Stände in neuen Fotos."
+          }
+        }
+      }
+    },
+    "Add a tariff to a meter to see what its consumption costs." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lege für einen Zähler einen Tarif an, um zu sehen, was sein Verbrauch kostet."
+          }
+        }
+      }
+    },
+    "Add as Another Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als weiteren Zähler hinzufügen"
+          }
+        }
+      }
+    },
+    "Add Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler hinzufügen"
+          }
+        }
+      }
+    },
+    "Add Photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto hinzufügen"
+          }
+        }
+      }
+    },
+    "Add Photos" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotos hinzufügen"
+          }
+        }
+      }
+    },
+    "Add Register" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählwerk hinzufügen"
+          }
+        }
+      }
+    },
+    "Add Tariff" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarif hinzufügen"
+          }
+        }
+      }
+    },
+    "Added" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hinzugefügt"
+          }
+        }
+      }
+    },
+    "Adding the photos stopped: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Hinzufügen wurde abgebrochen: %@"
+          }
+        }
+      }
+    },
+    "after %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nach %@"
+          }
+        }
+      }
+    },
+    "All Data Deleted" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Daten gelöscht"
+          }
+        }
+      }
+    },
+    "All your meters" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle deine Zähler"
+          }
+        }
+      }
+    },
+    "Already Present" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bereits vorhanden"
+          }
+        }
+      }
+    },
+    "An import adds everything that is missing, readings deleted since the last import included. With this on, it adds only the tariffs and leaves meters and readings as they are." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Import fügt alles hinzu, was fehlt, auch Stände, die seit dem letzten Import gelöscht wurden. Ist dies an, fügt er nur die Tarife hinzu und lässt Zähler und Stände, wie sie sind."
+          }
+        }
+      }
+    },
+    "An import with an earlier version may have left out the readings after a meter replacement. Importing again adds everything that is missing, meters and readings deleted since the last import included." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Import mit einer früheren Version hat die Stände nach einem Zählerwechsel möglicherweise ausgelassen. Ein erneuter Import fügt alles hinzu, was fehlt, auch Zähler und Stände, die seit dem letzten Import gelöscht wurden."
+          }
+        }
+      }
+    },
+    "Another tariff already applies from the beginning." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein anderer Tarif gilt schon von Anfang an."
+          }
+        }
+      }
+    },
+    "Another tariff already starts on this day." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An diesem Tag beginnt schon ein anderer Tarif."
+          }
+        }
+      }
+    },
+    "Answered: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beantwortet: %@"
+          }
+        }
+      }
+    },
+    "Archive Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler archivieren"
+          }
+        }
+      }
+    },
+    "Archived" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archiviert"
+          }
+        }
+      }
+    },
+    "Automatic Backups" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatische Backups"
+          }
+        }
+      }
+    },
+    "Automatic backups hold no photos." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatische Backups enthalten keine Fotos."
+          }
+        }
+      }
+    },
+    "Average per Month" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durchschnitt pro Monat"
+          }
+        }
+      }
+    },
+    "Back" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück"
+          }
+        }
+      }
+    },
+    "Backup" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup"
+          }
+        }
+      }
+    },
+    "Backup failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Barcode" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barcode"
+          }
+        }
+      }
+    },
+    "Base fee %@ per month" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grundgebühr %@ pro Monat"
+          }
+        }
+      }
+    },
+    "Base Fee per Month" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grundgebühr pro Monat"
+          }
+        }
+      }
+    },
+    "Basement electricity" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Strom Keller"
+          }
+        }
+      }
+    },
+    "before %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "vor %@"
+          }
+        }
+      }
+    },
+    "Backed up first (Files app):" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorher gesichert (Dateien-App):"
+          }
+        }
+      }
+    },
+    "Before every import, the app backs up the data on this device to the Backups folder, which you find in the Files app under On My iPhone > Roommate Albert." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vor jedem Import sichert die App die Daten auf diesem Gerät im Ordner Backups, den du in der Dateien-App unter Auf meinem iPhone > Roommate Albert findest."
+          }
+        }
+      }
+    },
+    "between %@ and %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "zwischen %1$@ und %2$@"
+          }
+        }
+      }
+    },
+    "Came Before" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kam davor"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
+          }
+        }
+      }
+    },
+    "Change Display Unit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anzeigeeinheit umstellen"
+          }
+        }
+      }
+    },
+    "Change Display Unit to %@?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anzeigeeinheit auf %@ umstellen?"
+          }
+        }
+      }
+    },
+    "Changing a date moves the readings and photos between the old and the new date to the device they now belong to." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Änderst du ein Datum, wandern die Stände und Fotos zwischen altem und neuem Datum zu dem Gerät, zu dem sie jetzt gehören."
+          }
+        }
+      }
+    },
+    "Checked with iCloud at %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit iCloud abgeglichen um %@."
+          }
+        }
+      }
+    },
+    "Checking the iCloud account…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud-Konto wird geprüft …"
+          }
+        }
+      }
+    },
+    "Checking with iCloud…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird mit iCloud abgeglichen …"
+          }
+        }
+      }
+    },
+    "Choose" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auswählen"
+          }
+        }
+      }
+    },
+    "Register chosen by history" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählwerk nach Verlauf gewählt"
+          }
+        }
+      }
+    },
+    "This meter has several registers. Choose the one this photo shows." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieser Zähler hat mehrere Zählwerke. Wähle das, das dieses Foto zeigt."
+          }
+        }
+      }
+    },
+    "Choose a meter." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle einen Zähler."
+          }
+        }
+      }
+    },
+    "Choose a register." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle ein Zählwerk."
+          }
+        }
+      }
+    },
+    "Choose File or Folder" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datei oder Ordner wählen"
+          }
+        }
+      }
+    },
+    "Choose Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler auswählen"
+          }
+        }
+      }
+    },
+    "Choose Photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto auswählen"
+          }
+        }
+      }
+    },
+    "Choose Register" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählwerk auswählen"
+          }
+        }
+      }
+    },
+    "Choose the meter this one replaced. Its devices come before the ones here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle den Zähler, den dieser ersetzt hat. Seine Geräte reihen sich vor denen hier ein."
+          }
+        }
+      }
+    },
+    "Cold Water" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaltwasser"
+          }
+        }
+      }
+    },
+    "Compared with %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Vergleich zu %@"
+          }
+        }
+      }
+    },
+    "Compares only the days both years have costs for." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verglichen werden nur die Tage, für die beide Jahre Kosten haben."
+          }
+        }
+      }
+    },
+    "Confirm" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestätigen"
+          }
+        }
+      }
+    },
+    "Confirm in Review" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In „Prüfen“ bestätigen"
+          }
+        }
+      }
+    },
+    "Confirmed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestätigt"
+          }
+        }
+      }
+    },
+    "Consumption" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbrauch"
+          }
+        }
+      }
+    },
+    "Consumption of %@ is missing for %@, between the old meter's last reading and the new one's first." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für %1$@ fehlt der Verbrauch vom %2$@, zwischen dem letzten Stand des alten und dem ersten des neuen Zählers."
+          }
+        }
+      }
+    },
+    "Consumption per Month" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbrauch pro Monat"
+          }
+        }
+      }
+    },
+    "Consumption shows up once a meter has two readings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Verbrauch erscheint, sobald ein Zähler zwei Stände hat."
+          }
+        }
+      }
+    },
+    "Contact Support" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Support kontaktieren"
+          }
+        }
+      }
+    },
+    "Correct" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Korrigieren"
+          }
+        }
+      }
+    },
+    "Correct Reading" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stand korrigieren"
+          }
+        }
+      }
+    },
+    "Costs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kosten"
+          }
+        }
+      }
+    },
+    "Costs and statistics" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kosten und Statistik"
+          }
+        }
+      }
+    },
+    "Costs are only estimates and can differ from your bill." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Kosten sind nur Schätzungen und können von deiner Abrechnung abweichen."
+          }
+        }
+      }
+    },
+    "Costs cover only %@, the days between two readings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Kosten umfassen nur %@, die Tage zwischen zwei Ständen."
+          }
+        }
+      }
+    },
+    "Costs per Month" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kosten pro Monat"
+          }
+        }
+      }
+    },
+    "Costs show up once a meter with a tariff has consumption." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kosten erscheinen, sobald ein Zähler mit Tarif einen Verbrauch hat."
+          }
+        }
+      }
+    },
+    "Create Backup" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup erstellen"
+          }
+        }
+      }
+    },
+    "Creating the report failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bericht erstellen fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Current Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktueller Zähler"
+          }
+        }
+      }
+    },
+    "Current Reading" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktueller Stand"
+          }
+        }
+      }
+    },
+    "Dashed line: average per month." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestrichelte Linie: Durchschnitt pro Monat."
+          }
+        }
+      }
+    },
+    "Dashed line: meter replaced on %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestrichelte Linie: Zähler getauscht am %@"
+          }
+        }
+      }
+    },
+    "Data" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daten"
+          }
+        }
+      }
+    },
+    "Data from the previous version found" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daten der vorherigen Version gefunden"
+          }
+        }
+      }
+    },
+    "Date Not Possible" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datum nicht möglich"
+          }
+        }
+      }
+    },
+    "Day" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tag"
+          }
+        }
+      }
+    },
+    "Decimal Places" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nachkommastellen"
+          }
+        }
+      }
+    },
+    "Delete “%@”?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ löschen?"
+          }
+        }
+      }
+    },
+    "Delete All Data" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Daten löschen"
+          }
+        }
+      }
+    },
+    "Delete All Data?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Daten löschen?"
+          }
+        }
+      }
+    },
+    "Delete Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler löschen"
+          }
+        }
+      }
+    },
+    "Delete Reading" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stand löschen"
+          }
+        }
+      }
+    },
+    "Delete Tariff" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarif löschen"
+          }
+        }
+      }
+    },
+    "Delete this reading?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diesen Stand löschen?"
+          }
+        }
+      }
+    },
+    "Delete this tariff?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diesen Tarif löschen?"
+          }
+        }
+      }
+    },
+    "Deletes all meters, readings, tariffs and photos on this device and in iCloud, and with that on every device that syncs with it. Create a backup first to keep a copy." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Löscht alle Zähler, Stände, Tarife und Fotos auf diesem Gerät und in iCloud und damit auf jedem Gerät, das darüber synchronisiert. Erstelle vorher ein Backup, um eine Kopie zu behalten."
+          }
+        }
+      }
+    },
+    "Deleting failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Löschen fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Device" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerät"
+          }
+        }
+      }
+    },
+    "Devices" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geräte"
+          }
+        }
+      }
+    },
+    "Digits" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stellen"
+          }
+        }
+      }
+    },
+    "Display Unit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anzeigeeinheit"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fertig"
+          }
+        }
+      }
+    },
+    "Dots mark days with a reading. Tap a day for its values." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punkte markieren Tage mit Ablesung. Tippe auf einen Tag für seine Werte."
+          }
+        }
+      }
+    },
+    "Downloading from iCloud…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lädt aus iCloud …"
+          }
+        }
+      }
+    },
+    "Each register's readings go to the register chosen here. Registers with the same name are matched already." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Stände jedes Zählwerks wandern in das hier gewählte Zählwerk. Zählwerke mit gleichem Namen sind schon zugeordnet."
+          }
+        }
+      }
+    },
+    "Earlier Devices" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frühere Geräte"
+          }
+        }
+      }
+    },
+    "Edit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ändern"
+          }
+        }
+      }
+    },
+    "Edit Device" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerät bearbeiten"
+          }
+        }
+      }
+    },
+    "Edit Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler bearbeiten"
+          }
+        }
+      }
+    },
+    "Edit Reading" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stand bearbeiten"
+          }
+        }
+      }
+    },
+    "Edit Suggestion" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorschlag bearbeiten"
+          }
+        }
+      }
+    },
+    "Edit Tariff" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarif bearbeiten"
+          }
+        }
+      }
+    },
+    "Electricity" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Strom"
+          }
+        }
+      }
+    },
+    "Electricity, gas, water and heat, also with day and night registers." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Strom, Gas, Wasser und Wärme, auch mit Zählwerken für Tag und Nacht."
+          }
+        }
+      }
+    },
+    "Enter a name for the Meter, e.g. Basement electricity." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib einen Namen für den Zähler ein, z. B. Keller-Strom."
+          }
+        }
+      }
+    },
+    "Enter a name for the Register, e.g. HT, NT or Total." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib einen Namen für das Register ein, z. B. HT, NT oder Total."
+          }
+        }
+      }
+    },
+    "Enter a valid reading." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib einen gültigen Stand ein."
+          }
+        }
+      }
+    },
+    "Enter Reading" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stand eintragen"
+          }
+        }
+      }
+    },
+    "Entered by hand" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Von Hand eingetragen"
+          }
+        }
+      }
+    },
+    "Every meter, reading, tariff and photo is deleted on this device and in iCloud, and with that on every device that syncs with it. This cannot be undone." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Zähler, Stände, Tarife und Fotos werden auf diesem Gerät und in iCloud gelöscht und damit auf jedem Gerät, das darüber synchronisiert. Das lässt sich nicht rückgängig machen."
+          }
+        }
+      }
+    },
+    "Every value is a suggestion. You confirm it with one tap or correct it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeder Wert ist ein Vorschlag. Du bestätigst ihn mit einem Tipp oder korrigierst ihn."
+          }
+        }
+      }
+    },
+    "Everything is in iCloud." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alles ist in iCloud."
+          }
+        }
+      }
+    },
+    "Export" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export"
+          }
+        }
+      }
+    },
+    "Export as CSV" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als CSV exportieren"
+          }
+        }
+      }
+    },
+    "Export as ZIP" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als ZIP exportieren"
+          }
+        }
+      }
+    },
+    "Export failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Far more consumption per day than ever before." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viel mehr Verbrauch pro Tag als je zuvor."
+          }
+        }
+      }
+    },
+    "Feed-in Credit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einspeisevergütung"
+          }
+        }
+      }
+    },
+    "Files" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dateien"
+          }
+        }
+      }
+    },
+    "Final Reading" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Endstand"
+          }
+        }
+      }
+    },
+    "Final Readings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Endstände"
+          }
+        }
+      }
+    },
+    "Find Photos of This Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotos dieses Zählers suchen"
+          }
+        }
+      }
+    },
+    "Found on Photos" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf Fotos gefunden"
+          }
+        }
+      }
+    },
+    "from %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ab %@"
+          }
+        }
+      }
+    },
+    "From %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ab %@"
+          }
+        }
+      }
+    },
+    "From a photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus einem Foto"
+          }
+        }
+      }
+    },
+    "From the Beginning" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Von Anfang an"
+          }
+        }
+      }
+    },
+    "Full Access" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voller Zugriff"
+          }
+        }
+      }
+    },
+    "Gas" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gas"
+          }
+        }
+      }
+    },
+    "Gas is billed per kWh, but the meter counts m³. Enter the price per kWh × calorific value × z-number from your bill: about ten times the price per kWh." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gas wird pro kWh abgerechnet, der Zähler zählt aber m³. Gib den Preis pro kWh × Brennwert × Zustandszahl von deiner Rechnung ein: etwa das Zehnfache des Preises pro kWh."
+          }
+        }
+      }
+    },
+    "Get Started" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erste Schritte"
+          }
+        }
+      }
+    },
+    "Give it a name and a photo. New photos of the meter are recognized by this photo and its serial number." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib ihm einen Namen und ein Foto. Neue Fotos des Zählers erkennt die App an diesem Foto und an der Zählernummer."
+          }
+        }
+      }
+    },
+    "Heat" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wärme"
+          }
+        }
+      }
+    },
+    "History" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlauf"
+          }
+        }
+      }
+    },
+    "Hide" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausblenden"
+          }
+        }
+      }
+    },
+    "Hot Water" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warmwasser"
+          }
+        }
+      }
+    },
+    "HT, NT or Total" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HT, NT oder Gesamt"
+          }
+        }
+      }
+    },
+    "iCloud" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud"
+          }
+        }
+      }
+    },
+    "iCloud cannot be reached right now, so nothing was deleted. Try again later." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud ist gerade nicht erreichbar, deshalb wurde nichts gelöscht. Versuch es später noch einmal."
+          }
+        }
+      }
+    },
+    "iCloud could not be reached." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud ist nicht erreichbar."
+          }
+        }
+      }
+    },
+    "iCloud is not checked while sync is off." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei ausgeschalteter Synchronisierung wird iCloud nicht abgeglichen."
+          }
+        }
+      }
+    },
+    "iCloud is restricted on this device." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud ist auf diesem Gerät eingeschränkt."
+          }
+        }
+      }
+    },
+    "iCloud is temporarily unavailable." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud ist vorübergehend nicht verfügbar."
+          }
+        }
+      }
+    },
+    "iCloud sync" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud-Synchronisierung"
+          }
+        }
+      }
+    },
+    "iCloud Sync" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud-Sync"
+          }
+        }
+      }
+    },
+    "If this was no replacement but another meter, the device gets a meter of its own with its readings and photos. The tariffs stay here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "War das kein Wechsel, sondern ein anderer Zähler, bekommt das Gerät einen eigenen Zähler mit seinen Ständen und Fotos. Die Tarife bleiben hier."
+          }
+        }
+      }
+    },
+    "Import" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importieren"
+          }
+        }
+      }
+    },
+    "Import Again" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erneut importieren"
+          }
+        }
+      }
+    },
+    "Import Area" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import"
+          }
+        }
+      }
+    },
+    "Import Automatic Backup" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisches Backup importieren"
+          }
+        }
+      }
+    },
+    "Import Automatic Backup?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisches Backup importieren?"
+          }
+        }
+      }
+    },
+    "Import Backup" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup importieren"
+          }
+        }
+      }
+    },
+    "Import Complete" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import abgeschlossen"
+          }
+        }
+      }
+    },
+    "Import Data" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daten importieren"
+          }
+        }
+      }
+    },
+    "Import Database" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datenbank importieren"
+          }
+        }
+      }
+    },
+    "Import Database?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datenbank importieren?"
+          }
+        }
+      }
+    },
+    "Import failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Import its meters, readings and tariffs and carry on where you left off. Nothing is imported until you confirm." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importiere ihre Zähler, Stände und Tarife und mach weiter, wo du aufgehört hast. Importiert wird erst, wenn du bestätigst."
+          }
+        }
+      }
+    },
+    "Imported" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importiert"
+          }
+        }
+      }
+    },
+    "Improving suggestions…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorschläge werden verbessert …"
+          }
+        }
+      }
+    },
+    "In sync" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abgeglichen"
+          }
+        }
+      }
+    },
+    "Indie developer" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indie-Entwickler"
+          }
+        }
+      }
+    },
+    "Initial Reading" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anfangsstand"
+          }
+        }
+      }
+    },
+    "Installed On" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eingebaut am"
+          }
+        }
+      }
+    },
+    "Installed on %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eingebaut am %@"
+          }
+        }
+      }
+    },
+    "Introduction" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einführung"
+          }
+        }
+      }
+    },
+    "Keep as Separate Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als eigenen Zähler führen"
+          }
+        }
+      }
+    },
+    "Keep as Separate Meter?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als eigenen Zähler führen?"
+          }
+        }
+      }
+    },
+    "Keep the app open until everything is in iCloud." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lass die App geöffnet, bis alles in iCloud ist."
+          }
+        }
+      }
+    },
+    "Last checked: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuletzt abgeglichen: %@"
+          }
+        }
+      }
+    },
+    "Last synced: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuletzt synchronisiert: %@"
+          }
+        }
+      }
+    },
+    "Later" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Später"
+          }
+        }
+      }
+    },
+    "Leave a register empty if the new meter doesn't have it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lass ein Zählwerk leer, wenn der neue Zähler es nicht hat."
+          }
+        }
+      }
+    },
+    "Legal Notice" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impressum"
+          }
+        }
+      }
+    },
+    "Let's get started 🚀" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los geht’s 🚀"
+          }
+        }
+      }
+    },
+    "Limited Access" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eingeschränkter Zugriff"
+          }
+        }
+      }
+    },
+    "Line %lld of the CSV file cannot be read." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeile %lld der CSV-Datei kann nicht gelesen werden."
+          }
+        }
+      }
+    },
+    "Looking for new suggestions…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Vorschläge werden gesucht …"
+          }
+        }
+      }
+    },
+    "Looks like %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sieht aus wie %@"
+          }
+        }
+      }
+    },
+    "Looks like this meter, but shows another serial number." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sieht aus wie dieser Zähler, zeigt aber eine andere Zählernummer."
+          }
+        }
+      }
+    },
+    "Looks like this meter, but shows several other serial numbers." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sieht aus wie dieser Zähler, zeigt aber mehrere andere Zählernummern."
+          }
+        }
+      }
+    },
+    "Lower than an earlier reading. Meters never run backwards." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kleiner als ein früherer Stand. Zähler laufen nie rückwärts."
+          }
+        }
+      }
+    },
+    "Mac" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac"
+          }
+        }
+      }
+    },
+    "Merge" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenführen"
+          }
+        }
+      }
+    },
+    "Merge Meters?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler zusammenführen?"
+          }
+        }
+      }
+    },
+    "Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler"
+          }
+        }
+      }
+    },
+    "Meter photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählerfoto"
+          }
+        }
+      }
+    },
+    "Meter Readings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählerstände"
+          }
+        }
+      }
+    },
+    "Meter readings from the photos you take anyway." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählerstände aus den Fotos, die du ohnehin machst."
+          }
+        }
+      }
+    },
+    "Meter replaced" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler getauscht"
+          }
+        }
+      }
+    },
+    "Meter replaced on %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler getauscht am %@"
+          }
+        }
+      }
+    },
+    "Meter Replacement" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählerwechsel"
+          }
+        }
+      }
+    },
+    "Meters" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler"
+          }
+        }
+      }
+    },
+    "Meters without a tariff, and days before a meter's first tariff, are left out." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler ohne Tarif und Tage vor dem ersten Tarif eines Zählers bleiben außen vor."
+          }
+        }
+      }
+    },
+    "Meters, readings and tariffs of the newest automatic backup are added, without photos. Anything already here is skipped, and the backup stays as it is." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler, Stände und Tarife des neuesten automatischen Backups werden hinzugefügt, ohne Fotos. Was schon da ist, wird übersprungen, und das Backup bleibt, wie es ist."
+          }
+        }
+      }
+    },
+    "Meters, readings, tariffs and photos are added. Anything already here is skipped, and the previous version's data stays as it is." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler, Stände, Tarife und Fotos werden hinzugefügt. Was schon da ist, wird übersprungen, und die Daten der vorherigen Version bleiben, wie sie sind."
+          }
+        }
+      }
+    },
+    "Meters, readings, tariffs and photos are gone from this device and from iCloud." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler, Stände, Tarife und Fotos sind auf diesem Gerät und in iCloud gelöscht."
+          }
+        }
+      }
+    },
+    "Meters, readings, tariffs and photos are gone from this device. Without access to iCloud, nothing there was deleted." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler, Stände, Tarife und Fotos sind auf diesem Gerät gelöscht. Ohne Zugriff auf iCloud wurde dort nichts gelöscht."
+          }
+        }
+      }
+    },
+    "Meters, readings, tariffs and photos are stored in your iCloud and appear on every device signed in with the same Apple Account. Suggestions stay on each device, but a photo one device has searched is not searched again on another. When you sign out of iCloud or switch accounts, sync turns off and your data stays here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler, Zählerstände, Tarife und Fotos liegen in deiner iCloud und erscheinen auf jedem Gerät, das mit demselben Apple Account angemeldet ist. Vorschläge bleiben auf jedem Gerät für sich, aber ein Foto, das ein Gerät schon durchsucht hat, durchsucht kein anderes noch einmal. Meldest du dich bei iCloud ab oder wechselst das Konto, schaltet sich die Synchronisierung aus, und deine Daten bleiben hier."
+          }
+        }
+      }
+    },
+    "Meters, readings, tariffs and photos of the previous version are added. Anything already here is skipped, and the previous version's data stays as it is." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler, Stände, Tarife und Fotos der vorherigen Version werden hinzugefügt. Was schon da ist, wird übersprungen, und die Daten der vorherigen Version bleiben, wie sie sind."
+          }
+        }
+      }
+    },
+    "Month" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monat"
+          }
+        }
+      }
+    },
+    "Multiple meters" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehrere Zähler"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
+          }
+        }
+      }
+    },
+    "Nearby Entries · %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nachbareinträge · %@"
+          }
+        }
+      }
+    },
+    "New Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neuer Zähler"
+          }
+        }
+      }
+    },
+    "New Meter for %@?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neuer Zähler bei %@?"
+          }
+        }
+      }
+    },
+    "New photos in your library are compared with these to find readings of this meter." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Fotos in deiner Mediathek werden mit diesen verglichen, um Stände dieses Zählers zu finden."
+          }
+        }
+      }
+    },
+    "New Register" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues Zählwerk"
+          }
+        }
+      }
+    },
+    "New Tariff" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neuer Tarif"
+          }
+        }
+      }
+    },
+    "Newest Photo · %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neuestes Foto · %@"
+          }
+        }
+      }
+    },
+    "Next" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiter"
+          }
+        }
+      }
+    },
+    "No Access" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Zugriff"
+          }
+        }
+      }
+    },
+    "No Costs Yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Kosten"
+          }
+        }
+      }
+    },
+    "No data of the previous version was found on this device." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf diesem Gerät wurden keine Daten der vorherigen Version gefunden."
+          }
+        }
+      }
+    },
+    "No device was installed on this meter on the day of the photo." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Am Aufnahmetag war an diesem Zähler kein Gerät eingebaut."
+          }
+        }
+      }
+    },
+    "No entries before the replacement." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Einträge vor dem Wechsel."
+          }
+        }
+      }
+    },
+    "No entries from the replacement on." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Einträge ab dem Wechsel."
+          }
+        }
+      }
+    },
+    "No Legible Number" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne lesbare Nummer"
+          }
+        }
+      }
+    },
+    "No Meters" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Zähler"
+          }
+        }
+      }
+    },
+    "No Photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Foto"
+          }
+        }
+      }
+    },
+    "No price" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Preis"
+          }
+        }
+      }
+    },
+    "No reading after it shows yet whether the meter was replaced or the value is wrong." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch zeigt kein Stand danach, ob der Zähler gewechselt wurde oder der Wert falsch ist."
+          }
+        }
+      }
+    },
+    "No readings this month." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Stände in diesem Monat."
+          }
+        }
+      }
+    },
+    "No readings yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Stände"
+          }
+        }
+      }
+    },
+    "No Readings Yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Zählerstände"
+          }
+        }
+      }
+    },
+    "No serial number" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Zählernummer"
+          }
+        }
+      }
+    },
+    "No Serial Number" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Zählernummer"
+          }
+        }
+      }
+    },
+    "No Tariffs Yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Tarife"
+          }
+        }
+      }
+    },
+    "No Value Read" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Wert gelesen"
+          }
+        }
+      }
+    },
+    "None" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine"
+          }
+        }
+      }
+    },
+    "None of These" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine davon"
+          }
+        }
+      }
+    },
+    "Not Asked Yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch nicht gefragt"
+          }
+        }
+      }
+    },
+    "Not Imported" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht importiert"
+          }
+        }
+      }
+    },
+    "Not My Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht mein Zähler"
+          }
+        }
+      }
+    },
+    "Not signed in to iCloud. Sign in in the Settings app to sync." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht bei iCloud angemeldet. Melde dich in der Einstellungen-App an, um zu synchronisieren."
+          }
+        }
+      }
+    },
+    "Not synced yet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch nicht synchronisiert."
+          }
+        }
+      }
+    },
+    "Nothing imported" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nichts importiert"
+          }
+        }
+      }
+    },
+    "Nothing to Review" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nichts zu prüfen"
+          }
+        }
+      }
+    },
+    "Off" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus"
+          }
+        }
+      }
+    },
+    "Old Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alter Zähler"
+          }
+        }
+      }
+    },
+    "Old Meter for %@?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alter Zähler bei %@?"
+          }
+        }
+      }
+    },
+    "Oldest Photo · %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ältestes Foto · %@"
+          }
+        }
+      }
+    },
+    "On" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein"
+          }
+        }
+      }
+    },
+    "One tap to confirm" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Tipp zum Bestätigen"
+          }
+        }
+      }
+    },
+    "Only Add Tariffs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur Tarife hinzufügen"
+          }
+        }
+      }
+    },
+    "Only entries on the same side of the replacement; across it, the consumption says nothing." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur Einträge auf derselben Seite des Wechsels; über ihn hinweg sagt der Verbrauch nichts."
+          }
+        }
+      }
+    },
+    "Only the tariffs of the newest automatic backup are added, to the meters here. Meters and readings stay as they are, and so does the backup." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur die Tarife des neuesten automatischen Backups werden hinzugefügt, zu den Zählern hier. Zähler und Stände bleiben, wie sie sind, ebenso das Backup."
+          }
+        }
+      }
+    },
+    "Only the tariffs of the previous version are added, to the meters here. Meters, readings and photos stay as they are, and so does the previous version's data." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur die Tarife der vorherigen Version werden hinzugefügt, zu den Zählern hier. Zähler, Stände und Fotos bleiben, wie sie sind, ebenso die Daten der vorherigen Version."
+          }
+        }
+      }
+    },
+    "Open Settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen öffnen"
+          }
+        }
+      }
+    },
+    "Order" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reihenfolge"
+          }
+        }
+      }
+    },
+    "Photo %lld of %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto %lld von %lld"
+          }
+        }
+      }
+    },
+    "Photo Access" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotozugriff"
+          }
+        }
+      }
+    },
+    "Photo, number, digits" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto, Nummer, Stellen"
+          }
+        }
+      }
+    },
+    "Photograph your meters" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler fotografieren"
+          }
+        }
+      }
+    },
+    "Photos" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotos"
+          }
+        }
+      }
+    },
+    "Photos are read on your device. Backups and a ZIP export keep your data safe." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotos werden auf deinem Gerät ausgelesen. Backups und ein ZIP-Export sichern deine Daten."
+          }
+        }
+      }
+    },
+    "Photos searched: %lld · New suggestions: %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durchsuchte Fotos: %lld · Neue Vorschläge: %lld"
+          }
+        }
+      }
+    },
+    "Photos: %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotos: %lld"
+          }
+        }
+      }
+    },
+    "Picked by hand" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Von Hand ausgewählt"
+          }
+        }
+      }
+    },
+    "Possible Meter Replacements" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mögliche Zählerwechsel"
+          }
+        }
+      }
+    },
+    "Prefilled from the suggestion of %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorbelegt aus dem Vorschlag vom %@."
+          }
+        }
+      }
+    },
+    "Previous Version" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorherige Version"
+          }
+        }
+      }
+    },
+    "Price per %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preis pro %@"
+          }
+        }
+      }
+    },
+    "Printed on the meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Steht auf dem Zähler"
+          }
+        }
+      }
+    },
+    "Privacy Policy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datenschutzerklärung"
+          }
+        }
+      }
+    },
+    "Read Number" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gelesene Nummer"
+          }
+        }
+      }
+    },
+    "Read On" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abgelesen am"
+          }
+        }
+      }
+    },
+    "Reading" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stand"
+          }
+        }
+      }
+    },
+    "Readings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stände"
+          }
+        }
+      }
+    },
+    "Readings May Be Missing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Möglicherweise fehlen Stände"
+          }
+        }
+      }
+    },
+    "Readings from photos" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stände aus Fotos"
+          }
+        }
+      }
+    },
+    "Readings in %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stände im %@"
+          }
+        }
+      }
+    },
+    "Recognized by appearance" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Am Aussehen erkannt"
+          }
+        }
+      }
+    },
+    "Recognized by serial number" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An der Zählernummer erkannt"
+          }
+        }
+      }
+    },
+    "Recognized: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erkannt: %@"
+          }
+        }
+      }
+    },
+    "Record Meter Replacement" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählerwechsel eintragen"
+          }
+        }
+      }
+    },
+    "Reference photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referenzfoto"
+          }
+        }
+      }
+    },
+    "Reference Photos" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referenzfotos"
+          }
+        }
+      }
+    },
+    "Register" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählwerk"
+          }
+        }
+      }
+    },
+    "Register Name" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name des Zählwerks"
+          }
+        }
+      }
+    },
+    "Registers" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählwerke"
+          }
+        }
+      }
+    },
+    "Reject" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwerfen"
+          }
+        }
+      }
+    },
+    "Remove “%@”?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ entfernen?"
+          }
+        }
+      }
+    },
+    "Remove Photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto entfernen"
+          }
+        }
+      }
+    },
+    "Remove Register" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählwerk entfernen"
+          }
+        }
+      }
+    },
+    "Remove Value" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wert entfernen"
+          }
+        }
+      }
+    },
+    "Removed On" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausgebaut am"
+          }
+        }
+      }
+    },
+    "Replaced Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ersetzter Zähler"
+          }
+        }
+      }
+    },
+    "Replaced On" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getauscht am"
+          }
+        }
+      }
+    },
+    "Replaces Another Meter…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ersetzt einen anderen Zähler …"
+          }
+        }
+      }
+    },
+    "Replaces Current" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ersetzt den aktuellen"
+          }
+        }
+      }
+    },
+    "Report Recognition Error" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erkennungsfehler melden"
+          }
+        }
+      }
+    },
+    "Return to Review" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück in Prüfen"
+          }
+        }
+      }
+    },
+    "Return to Review?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück in Prüfen?"
+          }
+        }
+      }
+    },
+    "Review" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prüfen"
+          }
+        }
+      }
+    },
+    "Roommate Albert" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Roommate Albert"
+          }
+        }
+      }
+    },
+    "Roommate Albert finds the photos and proposes each value. One tap stores it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Roommate Albert findet die Fotos und schlägt jeden Stand vor. Ein Tipp speichert ihn."
+          }
+        }
+      }
+    },
+    "Roommate Albert only sees the photos you selected. Meter photos outside that selection are not found." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Roommate Albert sieht nur die Fotos, die du ausgewählt hast. Zählerfotos außerhalb dieser Auswahl werden nicht gefunden."
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sichern"
+          }
+        }
+      }
+    },
+    "Save Photo Location" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahmeort sichern"
+          }
+        }
+      }
+    },
+    "Save the Date First" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuerst das Datum sichern"
+          }
+        }
+      }
+    },
+    "Saving failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sichern fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Search Photos" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotos durchsuchen"
+          }
+        }
+      }
+    },
+    "Searched Photos" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durchsuchte Fotos"
+          }
+        }
+      }
+    },
+    "Searching Photos · %lld of %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotos werden durchsucht · %lld von %lld"
+          }
+        }
+      }
+    },
+    "See your consumption per day, month and year, and what it costs with your own tariffs." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sieh deinen Verbrauch pro Tag, Monat und Jahr und was er mit deinen eigenen Tarifen kostet."
+          }
+        }
+      }
+    },
+    "Sending the mail failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mail senden fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Sends this photo and a diagnostics report to support." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sendet dieses Foto und einen Diagnosebericht an den Support."
+          }
+        }
+      }
+    },
+    "Serial Number" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählernummer"
+          }
+        }
+      }
+    },
+    "Serial Number %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seriennummer %@"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen"
+          }
+        }
+      }
+    },
+    "Several Numbers" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehrere Nummern"
+          }
+        }
+      }
+    },
+    "Shares a copy of this backup." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teilt eine Kopie dieses Backups."
+          }
+        }
+      }
+    },
+    "Show" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anzeigen"
+          }
+        }
+      }
+    },
+    "Show %lld More Entries" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld weiteren Eintrag anzeigen"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld weitere Einträge anzeigen"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Show %lld More Entry"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Show %lld More Entries"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Show %lld Older Entries" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld älteren Eintrag anzeigen"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ältere Einträge anzeigen"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Show %lld Older Entry"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Show %lld Older Entries"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Show All %lld Readings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle %lld Stände anzeigen"
+          }
+        }
+      }
+    },
+    "Show Less" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weniger anzeigen"
+          }
+        }
+      }
+    },
+    "Show Photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto zeigen"
+          }
+        }
+      }
+    },
+    "Spreadsheets" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tabellen"
+          }
+        }
+      }
+    },
+    "Start Date" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Startdatum"
+          }
+        }
+      }
+    },
+    "Statistics" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Statistik"
+          }
+        }
+      }
+    },
+    "Statistics & costs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Statistik & Kosten"
+          }
+        }
+      }
+    },
+    "Status" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status"
+          }
+        }
+      }
+    },
+    "Stays on your device" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bleibt auf deinem Gerät"
+          }
+        }
+      }
+    },
+    "Step %lld of %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schritt %lld von %lld"
+          }
+        }
+      }
+    },
+    "Suggestion" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorschlag"
+          }
+        }
+      }
+    },
+    "Suggestions" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorschläge"
+          }
+        }
+      }
+    },
+    "Support and get support from an indie developer." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unterstütze einen Indie-Entwickler und erhalte Unterstützung von ihm."
+          }
+        }
+      }
+    },
+    "Sync failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchronisierung fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Sync is not available in this build." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchronisierung ist in diesem Build nicht verfügbar."
+          }
+        }
+      }
+    },
+    "Sync is off. Your data stays on this device." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchronisierung ist ausgeschaltet. Deine Daten bleiben auf diesem Gerät."
+          }
+        }
+      }
+    },
+    "Sync is on." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchronisierung ist eingeschaltet."
+          }
+        }
+      }
+    },
+    "Sync Now" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jetzt synchronisieren"
+          }
+        }
+      }
+    },
+    "Sync with iCloud" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit iCloud synchronisieren"
+          }
+        }
+      }
+    },
+    "Syncing…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird synchronisiert …"
+          }
+        }
+      }
+    },
+    "Take a photo of your meter as usual. Roommate Albert finds it in your library and reads the value." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotografiere deinen Zähler wie gewohnt. Roommate Albert findet das Foto in deiner Mediathek und liest den Stand ab."
+          }
+        }
+      }
+    },
+    "Take Photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto aufnehmen"
+          }
+        }
+      }
+    },
+    "Take photos of your meters with the Camera app. Search Photos finds the readings in them." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotografiere deine Zähler mit der Kamera-App. „Fotos durchsuchen“ findet die Stände darin."
+          }
+        }
+      }
+    },
+    "Taken" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufgenommen"
+          }
+        }
+      }
+    },
+    "Taken On" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufgenommen am"
+          }
+        }
+      }
+    },
+    "Takes the suggestion as the reading." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übernimmt den Vorschlag als Stand."
+          }
+        }
+      }
+    },
+    "Tap a month to see its days." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tippe auf einen Monat, um seine Tage zu sehen."
+          }
+        }
+      }
+    },
+    "Tap a month to see what each meter cost." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tippe auf einen Monat, um zu sehen, was jeder Zähler gekostet hat."
+          }
+        }
+      }
+    },
+    "Tariff Prices" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarifpreise"
+          }
+        }
+      }
+    },
+    "Tariffs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarife"
+          }
+        }
+      }
+    },
+    "The backup before the import could not be saved: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Backup vor dem Import ließ sich nicht speichern: %@"
+          }
+        }
+      }
+    },
+    "The CSV holds every reading with its meter, register, serial number and the price per unit in force, without photos. The ZIP holds the photos of all readings and the same CSV." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die CSV-Datei enthält jeden Stand mit Zähler, Register, Seriennummer und dem damals gültigen Preis pro Einheit, ohne Fotos. Die ZIP-Datei enthält die Fotos aller Stände und dieselbe CSV-Datei."
+          }
+        }
+      }
+    },
+    "The current meter has data from %@ on; a replacement lies after that. For an older meter, choose “Came Before”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der aktuelle Zähler hat Daten ab dem %@; ein Wechsel liegt danach. Für einen älteren Zähler wähle „Kam davor“."
+          }
+        }
+      }
+    },
+    "The data contains a meter unit this version does not know: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Daten enthalten eine Zählereinheit, die diese Version nicht kennt: %@"
+          }
+        }
+      }
+    },
+    "The data of the previous version is incomplete." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Daten der vorherigen Version sind unvollständig."
+          }
+        }
+      }
+    },
+    "The date has to lie between the meter replacements before and after it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Datum muss zwischen dem Zählerwechsel davor und dem danach liegen."
+          }
+        }
+      }
+    },
+    "The iCloud account could not be checked." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das iCloud-Konto konnte nicht geprüft werden."
+          }
+        }
+      }
+    },
+    "The meter after it was installed on %@; the replacement lies after that." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Zähler danach wurde am %@ eingebaut; der Wechsel liegt danach."
+          }
+        }
+      }
+    },
+    "The meter has no current device." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Zähler hat kein aktuelles Gerät."
+          }
+        }
+      }
+    },
+    "The meter has readings, so only types with the same unit are offered." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Zähler hat schon Stände, daher stehen nur Arten mit derselben Einheit zur Wahl."
+          }
+        }
+      }
+    },
+    "The meter replacement could not be opened" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Zählerwechsel ließ sich nicht öffnen"
+          }
+        }
+      }
+    },
+    "The next reading is back above the one before: probably a typo. About %@ would be expected." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Stand danach liegt wieder über dem davor: Wahrscheinlich ein Tippfehler. Erwartet wären etwa %@."
+          }
+        }
+      }
+    },
+    "The photo could not be read" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Foto konnte nicht gelesen werden"
+          }
+        }
+      }
+    },
+    "The photo is deleted with the reading." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Foto wird mit dem Stand gelöscht."
+          }
+        }
+      }
+    },
+    "The photo library could not be read." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Mediathek konnte nicht gelesen werden."
+          }
+        }
+      }
+    },
+    "The photo's readings are deleted, and the photo appears in Review again, where you can assign it to another meter." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Stände dieses Fotos werden gelöscht, und das Foto erscheint wieder unter „Prüfen“. Dort kannst du es einem anderen Zähler zuordnen."
+          }
+        }
+      }
+    },
+    "The previous version's daily backups. Sharing one sends a copy, for example to support; the file on this device stays as it is." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die täglichen Backups der vorherigen Version. Teilen sendet eine Kopie, etwa an den Support; die Datei auf diesem Gerät bleibt, wie sie ist."
+          }
+        }
+      }
+    },
+    "The reading of %@ is below the one before." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Stand vom %@ liegt unter dem davor."
+          }
+        }
+      }
+    },
+    "The reading of %@ is lower than the one before." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Stand vom %@ ist niedriger als der davor."
+          }
+        }
+      }
+    },
+    "The readings after it go on from this value: the meter was probably replaced." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Stände danach gehen von diesem Wert aus weiter: Wahrscheinlich wurde der Zähler gewechselt."
+          }
+        }
+      }
+    },
+    "The search stopped: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Suche wurde abgebrochen: %@"
+          }
+        }
+      }
+    },
+    "The serial number tells two meters of the same model apart in photos." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An der Zählernummer unterscheidet die App zwei baugleiche Zähler auf Fotos."
+          }
+        }
+      }
+    },
+    "Their photos become reference photos once the replacement is recorded and you import again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ihre Fotos werden zu Referenzfotos, sobald der Wechsel eingetragen ist und du erneut importierst."
+          }
+        }
+      }
+    },
+    "These readings were imported but are lower than the one before. If the meter was replaced, tap one to record the replacement." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Stände wurden importiert, sind aber niedriger als der davor. Wurde der Zähler getauscht, tippe einen an, um den Wechsel einzutragen."
+          }
+        }
+      }
+    },
+    "This backup comes from a newer version of Roommate Albert. Update the app, then import it again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Backup stammt aus einer neueren Version von Roommate Albert. Aktualisiere die App und importiere es dann erneut."
+          }
+        }
+      }
+    },
+    "This database is not from the previous version. A backup of this version is imported with “Import Backup”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Datenbank stammt nicht aus der vorherigen Version. Ein Backup dieser Version importierst du mit „Backup importieren“."
+          }
+        }
+      }
+    },
+    "This file holds only the meters or tariffs of an export. Choose the whole export folder, the file RoommateAlbert-datapoints.json in it, or a backup." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Datei enthält nur die Zähler oder Tarife eines Exports. Wähle den ganzen Export-Ordner, die Datei RoommateAlbert-datapoints.json darin oder ein Backup."
+          }
+        }
+      }
+    },
+    "This file is not a Roommate Albert backup." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Datei ist kein Backup von Roommate Albert."
+          }
+        }
+      }
+    },
+    "This is not a backup, export or database of the previous version." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das ist kein Backup, kein Export und keine Datenbank der vorherigen Version."
+          }
+        }
+      }
+    },
+    "This meter already has a device with this number. Change when it was installed or removed under Devices." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieser Zähler hat schon ein Gerät mit dieser Nummer. Wann es ein- oder ausgebaut wurde, änderst du unter Geräte."
+          }
+        }
+      }
+    },
+    "This register is already used by another value." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Zählwerk ist schon einem anderen Wert zugeordnet."
+          }
+        }
+      }
+    },
+    "Three steps, and your readings come in by themselves." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drei Schritte, und deine Zählerstände kommen von selbst."
+          }
+        }
+      }
+    },
+    "To change the serial number, digits or reference photos, tap the device in the meter's details." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nummer, Stellen und Referenzfotos änderst du mit einem Tipp auf das Gerät in den Details des Zählers."
+          }
+        }
+      }
+    },
+    "Total" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Summe"
+          }
+        }
+      }
+    },
+    "Total %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Summe %@"
+          }
+        }
+      }
+    },
+    "Turning on sync failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchronisierung konnte nicht eingeschaltet werden"
+          }
+        }
+      }
+    },
+    "Type" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Art"
+          }
+        }
+      }
+    },
+    "Unarchive Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archivierung aufheben"
+          }
+        }
+      }
+    },
+    "Unavailable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Unknown meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unbekannter Zähler"
+          }
+        }
+      }
+    },
+    "until %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bis %@"
+          }
+        }
+      }
+    },
+    "Uploading…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lädt hoch …"
+          }
+        }
+      }
+    },
+    "Usage %@ · Base fee %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbrauch %1$@ · Grundgebühr %2$@"
+          }
+        }
+      }
+    },
+    "Usage %@ · Feed-in %@ · Base fee %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbrauch %1$@ · Einspeisung %2$@ · Grundgebühr %3$@"
+          }
+        }
+      }
+    },
+    "Use %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ übernehmen"
+          }
+        }
+      }
+    },
+    "Use Text from Photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text aus dem Foto übernehmen"
+          }
+        }
+      }
+    },
+    "Valid From" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gültig ab"
+          }
+        }
+      }
+    },
+    "Value" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wert"
+          }
+        }
+      }
+    },
+    "Value %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wert %lld"
+          }
+        }
+      }
+    },
+    "Version %@ (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version %@ (%@)"
+          }
+        }
+      }
+    },
+    "What did the old meter show last?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was zeigte der alte Zähler zuletzt?"
+          }
+        }
+      }
+    },
+    "When was the meter replaced?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wann wurde der Zähler gewechselt?"
+          }
+        }
+      }
+    },
+    "Whenever you read a meter, take a photo with the Camera app. That is all." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wann immer du einen Zähler abliest, mach ein Foto mit der Kamera-App. Mehr nicht."
+          }
+        }
+      }
+    },
+    "Which meter is new?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcher Zähler ist neu?"
+          }
+        }
+      }
+    },
+    "Which serial number does the new meter have?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welche Zählernummer hat der neue Zähler?"
+          }
+        }
+      }
+    },
+    "With limited access, Roommate Albert can only open the photos you selected." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei eingeschränktem Zugriff kann Roommate Albert nur die Fotos öffnen, die du ausgewählt hast."
+          }
+        }
+      }
+    },
+    "Without a final reading, the consumption between the last reading and the replacement is missing." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Endstand fehlt der Verbrauch zwischen dem letzten Stand und dem Wechsel."
+          }
+        }
+      }
+    },
+    "Without a start date, the tariff applies to every day before the next one starts." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Startdatum gilt der Tarif an jedem Tag, bevor der nächste beginnt."
+          }
+        }
+      }
+    },
+    "Without access to your photos, no readings can be found in them." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Zugriff auf deine Fotos lassen sich darin keine Stände finden."
+          }
+        }
+      }
+    },
+    "Year" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jahr"
+          }
+        }
+      }
+    },
+    "Allow Access" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zugriff erlauben"
+          }
+        }
+      }
+    },
+    "Search Photos needs access to your photos." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„Fotos durchsuchen“ braucht Zugriff auf deine Fotos."
+          }
+        }
+      }
+    },
+    "Roommate Albert needs access to your photos to find meter readings in them." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Roommate Albert braucht Zugriff auf deine Fotos, um darin Zählerstände zu finden."
+          }
+        }
+      }
+    },
+    "The search ended early. Search Photos picks up where it stopped, and so does tonight's search while your device charges." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Suche wurde vorzeitig beendet. „Fotos durchsuchen“ macht dort weiter, wo sie aufgehört hat, ebenso die Suche heute Nacht, während dein Gerät lädt."
+          }
+        }
+      }
+    },
+    "At night, while your device charges, Roommate Albert also searches for new meter photos." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nachts, während dein Gerät lädt, sucht Roommate Albert außerdem nach neuen Zählerfotos."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

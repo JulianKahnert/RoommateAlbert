@@ -1,0 +1,616 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0D20B6B1290B421A8E250E2F /* ScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45270FCE125A4C8981AC0C4F /* ScreenshotTests.swift */; };
+		1801574D2F987E106F07DA44 /* AppUI in Frameworks */ = {isa = PBXBuildFile; productRef = 8AFD08F8F03D5E0DB8585C6B /* AppUI */; };
+		1D7A1350B22BC81F23803207 /* MeterRecognition in Frameworks */ = {isa = PBXBuildFile; productRef = 4ADB75C09886BF953ABB1602 /* MeterRecognition */; };
+		3E4AC71531F6551C0A6AEABB /* PhotoLibrary in Frameworks */ = {isa = PBXBuildFile; productRef = F8430113CFAF9048D610C46A /* PhotoLibrary */; };
+		3E7A1C5B9D2F4A6E8B0C1D2E /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 2D6B0A4C8E1F3B5D7A9C0E1F /* AppIcon.icon */; };
+		4DA86EE19D83FD693BC40E9D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 306B0892444F7A04BCA8596B /* PrivacyInfo.xcprivacy */; };
+		4FCF1DA69C648B8612F14798 /* InspectorKit in Frameworks */ = {isa = PBXBuildFile; productRef = 58067A83539EB8A7638A70B0 /* InspectorKit */; };
+		82DF87443C5822D3E518C9C4 /* Logging in Frameworks */ = {isa = PBXBuildFile; productRef = F955244BD83479E722967D63 /* Logging */; };
+		8F28BF9EA664B920D66D6174 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C540338CA0090ED890298E48 /* InfoPlist.xcstrings */; };
+		92819256A5FA4B9A5274DFDE /* Models in Frameworks */ = {isa = PBXBuildFile; productRef = 5D357C15C141CB925747EB22 /* Models */; };
+		9BAD1F74F4292E5E9DE5F8C6 /* DebugInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EBEDC3600B2EEE4A13FF852 /* DebugInspector.swift */; };
+		AE8B9E48AA93E89692657A10 /* RoommateAlbertApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B9858F421214ACFDB656431 /* RoommateAlbertApp.swift */; };
+		BF1C2CD00EF849EC90B3FC12 /* RecognitionDemo in Frameworks */ = {isa = PBXBuildFile; productRef = 115A320F453B4FA8BC0A1911 /* RecognitionDemo */; };
+		EB6E0CC8C595B7EF994D5FBB /* AppDiagnostics in Frameworks */ = {isa = PBXBuildFile; productRef = 3322B536CD3F308712E8CD21 /* AppDiagnostics */; };
+		F67BB9581587456CBE7113BF /* ScreenshotOutput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33C3769F2EC74BED8D8168B6 /* ScreenshotOutput.swift */; };
+		FE7218F7D8A0293230A98FA1 /* CompositionRoot.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE1CC2C84DAB614531677BA0 /* CompositionRoot.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		33336386215841AE95DD5A16 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A18076116B069F8ED80EEE02 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BBF5F79EFC30EDAAAC472819;
+			remoteInfo = RoommateAlbert;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0B9858F421214ACFDB656431 /* RoommateAlbertApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoommateAlbertApp.swift; sourceTree = "<group>"; };
+		2D6B0A4C8E1F3B5D7A9C0E1F /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		306B0892444F7A04BCA8596B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		33C3769F2EC74BED8D8168B6 /* ScreenshotOutput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotOutput.swift; sourceTree = "<group>"; };
+		45270FCE125A4C8981AC0C4F /* ScreenshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotTests.swift; sourceTree = "<group>"; };
+		4EBEDC3600B2EEE4A13FF852 /* DebugInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugInspector.swift; sourceTree = "<group>"; };
+		56AB185838A54EB19BF42537 /* Photos */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Photos; sourceTree = "<group>"; };
+		664F49B6F0816F527B286723 /* RoommateAlbert.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = RoommateAlbert.entitlements; sourceTree = "<group>"; };
+		6C09F1987A0234F5650EED4B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		7B75B9FF12EA2631A56D0F88 /* RoommateAlbertKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = RoommateAlbertKit; path = ../RoommateAlbertKit; sourceTree = SOURCE_ROOT; };
+		C3B44D66204C473A81FF0A2B /* RoommateAlbertUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RoommateAlbertUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C540338CA0090ED890298E48 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		EE1CC2C84DAB614531677BA0 /* CompositionRoot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompositionRoot.swift; sourceTree = "<group>"; };
+		F8CED12CECE8F0B8E55E2EB4 /* RoommateAlbert.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RoommateAlbert.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		168C93D52F4FD3D7DB2E1782 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EB6E0CC8C595B7EF994D5FBB /* AppDiagnostics in Frameworks */,
+				1801574D2F987E106F07DA44 /* AppUI in Frameworks */,
+				1D7A1350B22BC81F23803207 /* MeterRecognition in Frameworks */,
+				92819256A5FA4B9A5274DFDE /* Models in Frameworks */,
+				3E4AC71531F6551C0A6AEABB /* PhotoLibrary in Frameworks */,
+				BF1C2CD00EF849EC90B3FC12 /* RecognitionDemo in Frameworks */,
+				4FCF1DA69C648B8612F14798 /* InspectorKit in Frameworks */,
+				82DF87443C5822D3E518C9C4 /* Logging in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B440338DDE1A4A9BAB9A80C3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		09166AEC46FE4C2584496641 /* RoommateAlbertUITests */ = {
+			isa = PBXGroup;
+			children = (
+				56AB185838A54EB19BF42537 /* Photos */,
+				33C3769F2EC74BED8D8168B6 /* ScreenshotOutput.swift */,
+				45270FCE125A4C8981AC0C4F /* ScreenshotTests.swift */,
+			);
+			path = RoommateAlbertUITests;
+			sourceTree = "<group>";
+		};
+		0AF9FD8FAD35895C8E66C6E9 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				7B75B9FF12EA2631A56D0F88 /* RoommateAlbertKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		732FBA339B866E14F93DEC5B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F8CED12CECE8F0B8E55E2EB4 /* RoommateAlbert.app */,
+				C3B44D66204C473A81FF0A2B /* RoommateAlbertUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DE20286B099448DC4B74C6E4 = {
+			isa = PBXGroup;
+			children = (
+				0AF9FD8FAD35895C8E66C6E9 /* Packages */,
+				E1CD4FBFD8EF0BE2510FF285 /* RoommateAlbert */,
+				09166AEC46FE4C2584496641 /* RoommateAlbertUITests */,
+				732FBA339B866E14F93DEC5B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E1CD4FBFD8EF0BE2510FF285 /* RoommateAlbert */ = {
+			isa = PBXGroup;
+			children = (
+				2D6B0A4C8E1F3B5D7A9C0E1F /* AppIcon.icon */,
+				EE1CC2C84DAB614531677BA0 /* CompositionRoot.swift */,
+				4EBEDC3600B2EEE4A13FF852 /* DebugInspector.swift */,
+				6C09F1987A0234F5650EED4B /* Info.plist */,
+				C540338CA0090ED890298E48 /* InfoPlist.xcstrings */,
+				306B0892444F7A04BCA8596B /* PrivacyInfo.xcprivacy */,
+				664F49B6F0816F527B286723 /* RoommateAlbert.entitlements */,
+				0B9858F421214ACFDB656431 /* RoommateAlbertApp.swift */,
+			);
+			path = RoommateAlbert;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BBF5F79EFC30EDAAAC472819 /* RoommateAlbert */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 53B8BD7F1300B378C2F1DE34 /* Build configuration list for PBXNativeTarget "RoommateAlbert" */;
+			buildPhases = (
+				6C74975FA306FC09B44D4689 /* Sources */,
+				F5D5A5C2F48859EA7D013C7E /* SwiftLint */,
+				6D186193EDD0B4467701D737 /* Resources */,
+				168C93D52F4FD3D7DB2E1782 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RoommateAlbert;
+			packageProductDependencies = (
+				3322B536CD3F308712E8CD21 /* AppDiagnostics */,
+				8AFD08F8F03D5E0DB8585C6B /* AppUI */,
+				4ADB75C09886BF953ABB1602 /* MeterRecognition */,
+				5D357C15C141CB925747EB22 /* Models */,
+				F8430113CFAF9048D610C46A /* PhotoLibrary */,
+				115A320F453B4FA8BC0A1911 /* RecognitionDemo */,
+				58067A83539EB8A7638A70B0 /* InspectorKit */,
+				F955244BD83479E722967D63 /* Logging */,
+			);
+			productName = RoommateAlbert;
+			productReference = F8CED12CECE8F0B8E55E2EB4 /* RoommateAlbert.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F6DFA9A2188F4279843E9777 /* RoommateAlbertUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3E365F86BC9E4F65A48373CC /* Build configuration list for PBXNativeTarget "RoommateAlbertUITests" */;
+			buildPhases = (
+				E0D776B9B33A4C469896446F /* Sources */,
+				B440338DDE1A4A9BAB9A80C3 /* Frameworks */,
+				174E71DEA2844F568474F021 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1B0F4BC1B3394221A730B2CC /* PBXTargetDependency */,
+			);
+			name = RoommateAlbertUITests;
+			productName = RoommateAlbertUITests;
+			productReference = C3B44D66204C473A81FF0A2B /* RoommateAlbertUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A18076116B069F8ED80EEE02 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					BBF5F79EFC30EDAAAC472819 = {
+						DevelopmentTeam = 87KNVHZ8C7;
+						ProvisioningStyle = Automatic;
+					};
+					F6DFA9A2188F4279843E9777 = {
+						CreatedOnToolsVersion = 17.0;
+						DevelopmentTeam = 87KNVHZ8C7;
+						ProvisioningStyle = Automatic;
+						TestTargetID = BBF5F79EFC30EDAAAC472819;
+					};
+				};
+			};
+			buildConfigurationList = F2BBC585E9F748F80CBECC5F /* Build configuration list for PBXProject "RoommateAlbert" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				de,
+				en,
+			);
+			mainGroup = DE20286B099448DC4B74C6E4;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0C7AE4C52F787DF3FB34E704 /* XCRemoteSwiftPackageReference "inspector" */,
+				D80154DF70D7E5C33A6DE914 /* XCRemoteSwiftPackageReference "swift-log" */,
+				BF98EE4A878AE31C663A28EF /* XCLocalSwiftPackageReference "../RoommateAlbertKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 732FBA339B866E14F93DEC5B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BBF5F79EFC30EDAAAC472819 /* RoommateAlbert */,
+				F6DFA9A2188F4279843E9777 /* RoommateAlbertUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		174E71DEA2844F568474F021 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D186193EDD0B4467701D737 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3E7A1C5B9D2F4A6E8B0C1D2E /* AppIcon.icon in Resources */,
+				8F28BF9EA664B920D66D6174 /* InfoPlist.xcstrings in Resources */,
+				4DA86EE19D83FD693BC40E9D /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		F5D5A5C2F48859EA7D013C7E /* SwiftLint */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = SwiftLint;
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin:/usr/local/bin\"\nif command -v swiftlint > /dev/null; then\n  cd \"${SRCROOT}/..\"\n  swiftlint --quiet App || echo \"warning: SwiftLint crashed (exit $?)\"\nelse\n  echo \"warning: SwiftLint not installed, skipping the lint phase\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6C74975FA306FC09B44D4689 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE7218F7D8A0293230A98FA1 /* CompositionRoot.swift in Sources */,
+				9BAD1F74F4292E5E9DE5F8C6 /* DebugInspector.swift in Sources */,
+				AE8B9E48AA93E89692657A10 /* RoommateAlbertApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0D776B9B33A4C469896446F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F67BB9581587456CBE7113BF /* ScreenshotOutput.swift in Sources */,
+				0D20B6B1290B421A8E250E2F /* ScreenshotTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1B0F4BC1B3394221A730B2CC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BBF5F79EFC30EDAAAC472819 /* RoommateAlbert */;
+			targetProxy = 33336386215841AE95DD5A16 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		72466E96F846895FF42C34BE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		79B038E499B5123660A4FC5A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		B42E14F2CFE84021B2827B74 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 87KNVHZ8C7;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = de.juliankahnert.RoommateAlbertUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RoommateAlbert;
+			};
+			name = Release;
+		};
+		D9E06F75AF104448A4918231 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 87KNVHZ8C7;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = de.juliankahnert.RoommateAlbertUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RoommateAlbert;
+			};
+			name = Debug;
+		};
+		E8630A0AEA9E45B9D5470610 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = RoommateAlbert/RoommateAlbert.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 87KNVHZ8C7;
+				EXCLUDED_SOURCE_FILE_NAMES = (
+					"InspectorKit*",
+					DebugInspector.swift,
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RoommateAlbert/Info.plist;
+				INFOPLIST_PREPROCESS = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 2.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = de.juliankahnert.RoommateAlbert;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F134ED34DCEFF81F97931850 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = RoommateAlbert/RoommateAlbert.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 87KNVHZ8C7;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RoommateAlbert/Info.plist;
+				INFOPLIST_PREPROCESS = YES;
+				INFOPLIST_PREPROCESSOR_DEFINITIONS = "DEBUG=1";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 2.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = de.juliankahnert.RoommateAlbert;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3E365F86BC9E4F65A48373CC /* Build configuration list for PBXNativeTarget "RoommateAlbertUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D9E06F75AF104448A4918231 /* Debug */,
+				B42E14F2CFE84021B2827B74 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		53B8BD7F1300B378C2F1DE34 /* Build configuration list for PBXNativeTarget "RoommateAlbert" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F134ED34DCEFF81F97931850 /* Debug */,
+				E8630A0AEA9E45B9D5470610 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F2BBC585E9F748F80CBECC5F /* Build configuration list for PBXProject "RoommateAlbert" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				72466E96F846895FF42C34BE /* Debug */,
+				79B038E499B5123660A4FC5A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		BF98EE4A878AE31C663A28EF /* XCLocalSwiftPackageReference "../RoommateAlbertKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../RoommateAlbertKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0C7AE4C52F787DF3FB34E704 /* XCRemoteSwiftPackageReference "inspector" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/JulianKahnert/inspector";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+		D80154DF70D7E5C33A6DE914 /* XCRemoteSwiftPackageReference "swift-log" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-log";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.15.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		115A320F453B4FA8BC0A1911 /* RecognitionDemo */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RecognitionDemo;
+		};
+		3322B536CD3F308712E8CD21 /* AppDiagnostics */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AppDiagnostics;
+		};
+		4ADB75C09886BF953ABB1602 /* MeterRecognition */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MeterRecognition;
+		};
+		58067A83539EB8A7638A70B0 /* InspectorKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0C7AE4C52F787DF3FB34E704 /* XCRemoteSwiftPackageReference "inspector" */;
+			productName = InspectorKit;
+		};
+		5D357C15C141CB925747EB22 /* Models */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Models;
+		};
+		8AFD08F8F03D5E0DB8585C6B /* AppUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AppUI;
+		};
+		F8430113CFAF9048D610C46A /* PhotoLibrary */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PhotoLibrary;
+		};
+		F955244BD83479E722967D63 /* Logging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D80154DF70D7E5C33A6DE914 /* XCRemoteSwiftPackageReference "swift-log" */;
+			productName = Logging;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A18076116B069F8ED80EEE02 /* Project object */;
+}

@@ -1,0 +1,116 @@
+{
+  "datapoints" : [
+    {
+      "comment" : "",
+      "consumptionType" : "electricity",
+      "date" : 694252800,
+      "id" : "D0000001-0000-4000-8000-000000000001",
+      "value" : 1000.5
+    },
+    {
+      "comment" : "",
+      "consumptionType" : "electricity",
+      "date" : 696931200.25,
+      "id" : "D0000001-0000-4000-8000-000000000002",
+      "value" : 1100.25
+    },
+    {
+      "comment" : "Foto unscharf",
+      "consumptionType" : "electricity",
+      "date" : 699350400,
+      "id" : "D0000001-0000-4000-8000-000000000003",
+      "value" : 1200.75
+    },
+    {
+      "comment" : "neuer Zähler?",
+      "consumptionType" : "electricity",
+      "date" : 702028800,
+      "id" : "D0000001-0000-4000-8000-000000000004",
+      "value" : 20.5
+    },
+    {
+      "comment" : "",
+      "consumptionType" : "water",
+      "date" : 694252800,
+      "id" : "D0000001-0000-4000-8000-000000000005",
+      "value" : 100.123
+    },
+    {
+      "comment" : "Ablesung, nachgetragen",
+      "consumptionType" : "water",
+      "date" : 696931200,
+      "id" : "D0000001-0000-4000-8000-000000000006",
+      "value" : 105.5
+    },
+    {
+      "comment" : "",
+      "consumptionType" : "Heizung",
+      "date" : 695476800,
+      "id" : "D0000001-0000-4000-8000-000000000007",
+      "value" : 5000
+    },
+    {
+      "comment" : "",
+      "consumptionType" : "water",
+      "date" : 698140800,
+      "id" : "D0000001-0000-4000-8000-000000000008",
+      "value" : 10.75
+    },
+    {
+      "comment" : "",
+      "consumptionType" : "water",
+      "date" : 699350400,
+      "id" : "D0000001-0000-4000-8000-000000000009",
+      "value" : 110.25
+    }
+  ],
+  "meters" : [
+    {
+      "color" : "yellow",
+      "comment" : "Cellar",
+      "consumptionType" : "electricity",
+      "id" : "0B4E5C2A-9D1F-4E57-8A3B-1C2D3E4F5A61",
+      "location" : {
+        "latitude" : 52.5,
+        "longitude" : 13.4
+      },
+      "symbol" : "bolt",
+      "unit" : "kwh"
+    },
+    {
+      "color" : "blue",
+      "comment" : "",
+      "consumptionType" : "water",
+      "id" : "0B4E5C2A-9D1F-4E57-8A3B-1C2D3E4F5A62",
+      "symbol" : "drop",
+      "unit" : "m3"
+    },
+    {
+      "color" : "red",
+      "comment" : "",
+      "consumptionType" : "Heizung",
+      "id" : "0B4E5C2A-9D1F-4E57-8A3B-1C2D3E4F5A63",
+      "symbol" : "sun.max",
+      "unit" : "kwh"
+    }
+  ],
+  "tariffs" : [
+    {
+      "basePrice" : 12.5,
+      "consumptionType" : "electricity",
+      "endDate" : 709776000,
+      "id" : "7C0D1E2F-3A4B-4C5D-8E6F-708192A3B4C1",
+      "next" : "7C0D1E2F-3A4B-4C5D-8E6F-708192A3B4C2",
+      "pricePerUnit" : 0.32,
+      "startDate" : 694224000
+    },
+    {
+      "basePrice" : 13,
+      "consumptionType" : "electricity",
+      "id" : "7C0D1E2F-3A4B-4C5D-8E6F-708192A3B4C2",
+      "previous" : "7C0D1E2F-3A4B-4C5D-8E6F-708192A3B4C1",
+      "pricePerUnit" : 0.35,
+      "startDate" : 709862400
+    }
+  ]
+}

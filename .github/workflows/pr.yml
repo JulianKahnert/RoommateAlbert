@@ -1,0 +1,60 @@
+name: Run PR Checks
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+# Read-only token; no job uses secrets, so fork pull requests run the same way.
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  BuildAndTest:
+    # A draft is worked on with local runs; marking it ready for review starts the checks.
+    if: '!github.event.pull_request.draft'
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v7
+
+      # The kit compiles its SDK-27 code out behind `#if compiler(>=6.4)`, so an older Xcode passes
+      # without testing it. Select the newest installed Xcode 27 and fail if there is none.
+      - name: Select Xcode 27
+        run: |
+          xcode=$(ls -d /Applications/Xcode_27*.app 2>/dev/null | sort -V | tail -n 1)
+          if [ -z "$xcode" ]; then echo "::error::No Xcode 27 on this runner image"; exit 1; fi
+          sudo xcode-select -s "$xcode"
+          xcodebuild -version
+          swift --version
+
+      - name: Build RoommateAlbertKit
+        run: swift build
+        working-directory: RoommateAlbertKit
+
+      - name: Test RoommateAlbertKit
+        run: swift test
+        working-directory: RoommateAlbertKit
+
+  SwiftLint:
+    # Same guard as BuildAndTest's.
+    if: '!github.event.pull_request.draft'
+    # Ubuntu instead of macOS: linting needs no Apple toolchain, and the official Linux
+    # image below already ships the pinned SwiftLint binary.
+    runs-on: ubuntu-latest
+    # Pinned to the version installed locally (`swiftlint version`), so CI and a
+    # developer's machine report the same violations. The image has neither git nor
+    # curl; checkout falls back to the REST API to download the ref when git isn't on
+    # PATH, which is all this job needs since it lints the whole tree, not a diff.
+    container: ghcr.io/realm/swiftlint:0.65.1
+    steps:
+      - uses: actions/checkout@v7
+
+      # From the repo root, so .swiftlint.yml applies and .build checkouts stay excluded.
+      # A container job's `run:` steps exec into the running container with `sh`, so the
+      # image's `swiftlint` entrypoint plays no part here — the binary is invoked the same
+      # way the macOS job invoked it.
+      - name: Lint
+        run: swiftlint --strict

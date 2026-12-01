@@ -1,0 +1,5 @@
+id,date,type,value,comment
+,2023-05-01T06:30:00Z,gas,4711.25,ISO 8601 without ID
+,2023-06-01,gas,4750.5,
+,01.07.2023,gas,4801.0,"Ablesung, geschätzt"
+6D2F03A8-D669-47B3-987B-0651BA493F65,2023-08-01,gas,4850.0,with ID
