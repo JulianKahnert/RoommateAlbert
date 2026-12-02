@@ -1,5 +1,6 @@
 import Foundation
 @testable import LegacyImport
+import SQLiteData
 import Testing
 import TestSupport
 
@@ -44,6 +45,94 @@ extension BaseSuite {
             let found = await LegacyImporter.live(containerDirectory: missing, documentsDirectory: missing).previousVersionData()
 
             #expect(found == PreviousVersionData())
+        }
+    }
+}
+
+extension BaseSuite {
+    /// `hasReadings` asks what a file's existence does not: whether the old data holds a reading. The
+    /// previous version's empty store and backups were 42 bytes each (case 2).
+    @Suite struct PreviousVersionReadingsTests {
+        private static let emptyBackup = #"{"datapoints":[],"meters":[],"tariffs":[]}"#
+
+        @Test func aBackupWithReadingsAnswersYes() async throws {
+            let (container, documents) = try emptyContainer()
+            try addBackup(Data(contentsOf: Fixture.jsonBackup), named: "2023-04-02T10-00-00Z.json", in: documents)
+
+            #expect(await hasReadings(container, documents))
+        }
+
+        @Test func anEmptyBackupWithoutAStoreAnswersNo() async throws {
+            let (container, documents) = try emptyContainer()
+            try addBackup(Data(Self.emptyBackup.utf8), named: "2024-01-05T08-30-15Z.json", in: documents)
+
+            #expect(await !hasReadings(container, documents))
+        }
+
+        @Test func aStoreWithReadingsAnswersYesWithoutABackup() async throws {
+            let (container, documents) = try emptyContainer()
+            try FileManager.default.copyItem(at: Fixture.coreDataStore, to: container.appending(path: "private.sqlite"))
+
+            #expect(await hasReadings(container, documents))
+        }
+
+        @Test func anEmptyBackupFallsBackToTheStore() async throws {
+            let (container, documents) = try emptyContainer()
+            try addBackup(Data(Self.emptyBackup.utf8), named: "2024-01-05T08-30-15Z.json", in: documents)
+            try FileManager.default.copyItem(at: Fixture.coreDataStore, to: container.appending(path: "private.sqlite"))
+
+            #expect(await hasReadings(container, documents))
+        }
+
+        @Test func anEmptyStoreAndAnEmptyBackupAnswerNo() async throws {
+            let (container, documents) = try emptyContainer()
+            let store = container.appending(path: "private.sqlite")
+            try FileManager.default.copyItem(at: Fixture.coreDataStore, to: store)
+            let database = try DatabaseQueue(path: store.path(percentEncoded: false))
+            try await database.write { try $0.execute(sql: "DELETE FROM ZDBDATAPOINT") }
+            try database.close()
+            try addBackup(Data(Self.emptyBackup.utf8), named: "2024-01-05T08-30-15Z.json", in: documents)
+
+            #expect(await !hasReadings(container, documents))
+        }
+
+        @Test func anUnreadableStoreAnswersNo() async throws {
+            let (container, documents) = try emptyContainer()
+            try Data(count: 42).write(to: container.appending(path: "private.sqlite"))
+
+            #expect(await !hasReadings(container, documents))
+        }
+
+        @Test func nothingOnTheDeviceAnswersNo() async throws {
+            let (container, documents) = try emptyContainer()
+
+            #expect(await !hasReadings(container, documents))
+        }
+
+        @Test func countingLeavesTheStoreByteForByteAsItWas() async throws {
+            let (container, documents) = try emptyContainer()
+            let store = container.appending(path: "private.sqlite")
+            try FileManager.default.copyItem(at: Fixture.coreDataStore, to: store)
+            let before = try Data(contentsOf: store)
+
+            #expect(await hasReadings(container, documents))
+
+            #expect(try Data(contentsOf: store) == before)
+            #expect(try FileManager.default.contentsOfDirectory(atPath: container.path(percentEncoded: false)) == ["private.sqlite"])
+        }
+
+        private func hasReadings(_ container: URL, _ documents: URL) async -> Bool {
+            await LegacyImporter.live(containerDirectory: container, documentsDirectory: documents).previousVersionHasReadings()
+        }
+
+        private func emptyContainer() throws -> (container: URL, documents: URL) {
+            (try emptyFolder(named: "Application Support"), try emptyFolder(named: "Documents"))
+        }
+
+        private func addBackup(_ data: Data, named name: String, in documents: URL) throws {
+            let folder = documents.appending(path: "RoommateAlbertBackups", directoryHint: .isDirectory)
+            try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+            try data.write(to: folder.appending(path: name))
         }
     }
 }

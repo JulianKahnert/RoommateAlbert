@@ -30,6 +30,9 @@ public struct LegacyImporter: Sendable {
     /// The store and the automatic backups the previous version left on this device, found
     /// without importing anything.
     public var previousVersionData: @Sendable () async -> PreviousVersionData = { PreviousVersionData() }
+    /// Whether the previous version's data holds at least one reading; see
+    /// ``PreviousVersionData/hasReadings()``. Looking never imports.
+    public var previousVersionHasReadings: @Sendable () async -> Bool = { false }
 }
 
 extension LegacyImporter: DependencyKey {
@@ -64,6 +67,9 @@ extension LegacyImporter: DependencyKey {
             },
             previousVersionData: {
                 PreviousVersionData.find(containerDirectory: containerDirectory, documentsDirectory: documentsDirectory)
+            },
+            previousVersionHasReadings: {
+                PreviousVersionData.find(containerDirectory: containerDirectory, documentsDirectory: documentsDirectory).hasReadings()
             }
         )
     }

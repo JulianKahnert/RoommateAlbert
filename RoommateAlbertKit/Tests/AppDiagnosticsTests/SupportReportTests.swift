@@ -44,6 +44,23 @@ import Testing
         #expect(diagnostics["Previous Version Store"] == "absent")
     }
 
+    @Test func theLegacyImportRevisionIsNoneUntilAnImportStoredOne() async throws {
+        let defaults = try #require(UserDefaults(suiteName: "SupportReportTests-\(UUID().uuidString)"))
+        let report = { () async throws -> String? in
+            try await withDependencies {
+                $0.defaultAppStorage = defaults
+                try $0.bootstrapDatabase(at: ":memory:")
+            } operation: {
+                await AppChapter(version: "2.0.0", build: "7", environment: .appStore, applicationSupport: .temporaryDirectory.appending(path: UUID().uuidString))
+                    .diagnostics()["Legacy Import Revision"]
+            }
+        }
+
+        #expect(try await report() == "none")
+        defaults.set(2, forKey: "legacyImportRevision")
+        #expect(try await report() == "2")
+    }
+
     @Test func theDatabaseSizeCountsTheWriteAheadLog() async throws {
         let folder = URL.temporaryDirectory.appending(path: UUID().uuidString)
         try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)

@@ -218,6 +218,13 @@ extension LegacyImportFeature {
         let data = await legacyImporter.previousVersionData()
         return data.store != nil || !data.automaticBackups.isEmpty
     }
+
+    /// Whether the previous version's data holds a reading, which the first-import banner needs
+    /// before it speaks: a store and its backups can exist and be empty.
+    static func previousVersionHasReadings() async -> Bool {
+        @Dependency(LegacyImporter.self) var legacyImporter
+        return await legacyImporter.previousVersionHasReadings()
+    }
 }
 
 /// One of the previous version's automatic JSON backups, as the import area offers it for sharing.
@@ -267,30 +274,63 @@ extension SharedKey where Self == AppStorageKey<Int?> {
     static var reimportBannerDismissedRevision: Self { appStorage("reimportBannerDismissedRevision") }
 }
 
-/// The banner on top of the meters list that asks someone whose last full import ran with an
-/// older ``LegacyImportRevision`` to import again, while the previous version's data is still here.
+extension SharedKey where Self == AppStorageKey<Bool>.Default {
+    /// Whether the user hid the first-import form of the banner; a key of its own, so a later
+    /// reimport hint is not swallowed by it.
+    static var firstImportBannerDismissed: Self { Self[.appStorage("firstImportBannerDismissed"), default: false] }
+}
+
+/// The banner on top of the meters list, in two forms (``Form``), while the previous version's data
+/// is still on this device.
 ///
-/// It speaks only to someone with at least one reading from an import. A full import that succeeds
-/// records the current revision and hides it; hiding it by hand holds for the current revision only.
+/// ``Form/importAgain`` speaks only to someone with at least one reading from an import whose last
+/// full import ran with an older ``LegacyImportRevision``. ``Form/firstImport`` speaks to someone who
+/// never imported and whose old data holds at least one reading; the introduction is the only other
+/// place that offers the import. A full import that succeeds records the current revision and hides
+/// both; hiding by hand holds for the current revision (``Form/importAgain``) or for good
+/// (``Form/firstImport``). Deleting the import deletes this banner with it (ADR-006).
 @Reducer
 public struct ReimportBannerFeature {
+    /// Which question the banner asks; each has its own text and its own way to be hidden.
+    public enum Form: Equatable, Sendable {
+        case firstImport
+        case importAgain
+    }
+
     @ObservableState
     public struct State: Equatable {
         @Shared(.reimportBannerDismissedRevision) public var dismissedRevision
+        @Shared(.firstImportBannerDismissed) public var isFirstImportDismissed
         @Fetch(ImportedReadingsRequest()) public var hasImportedReadings = false
         @Shared(.legacyImportRevision) public var importRevision
         /// Whether the previous version's database or an automatic backup is on this device.
         public var previousVersionFound = false
+        /// Whether the previous version's data holds at least one reading; answered once per launch.
+        public var previousVersionHasReadings = false
+        /// Whether this launch already looked for readings in the previous version's data, so the
+        /// meters tab does not search the file system at every appearance.
+        var hasCheckedForFirstImport = false
 
         public init() {}
 
+        public var form: Form? {
+            if asksToImportAgain, previousVersionFound, hasImportedReadings { return .importAgain }
+            if asksForFirstImport, previousVersionHasReadings { return .firstImport }
+            return nil
+        }
+
         public var isVisible: Bool {
-            asksToImportAgain && previousVersionFound && hasImportedReadings
+            form != nil
         }
 
         /// No full import ran with the current revision, and the user did not hide the banner for it.
         var asksToImportAgain: Bool {
             (importRevision ?? 0) < LegacyImportRevision.current && (dismissedRevision ?? 0) < LegacyImportRevision.current
+        }
+
+        /// Nothing was ever imported on this device, and the user did not hide the first form.
+        var asksForFirstImport: Bool {
+            importRevision == nil && !hasImportedReadings && !isFirstImportDismissed
         }
     }
 
@@ -299,11 +339,12 @@ public struct ReimportBannerFeature {
         case hideButtonTapped
         case importButtonTapped
         case previousVersionChecked(found: Bool)
+        case previousVersionReadingsChecked(found: Bool)
         case task
 
         @CasePathable
         public enum Delegate: Equatable, Sendable {
-            /// The user wants to import again; ``AppFeature`` opens the import area.
+            /// The user wants to import; ``AppFeature`` opens the import area.
             case importAreaRequested
         }
     }
@@ -317,24 +358,47 @@ public struct ReimportBannerFeature {
                 return .none
 
             case .hideButtonTapped:
-                logger.info("Reimport banner hidden", metadata: ["revision": "\(LegacyImportRevision.current)"])
-                state.$dismissedRevision.withLock { $0 = LegacyImportRevision.current }
+                switch state.form {
+                case .firstImport:
+                    logger.info("First import banner hidden")
+                    state.$isFirstImportDismissed.withLock { $0 = true }
+
+                case .importAgain:
+                    logger.info("Reimport banner hidden", metadata: ["revision": "\(LegacyImportRevision.current)"])
+                    state.$dismissedRevision.withLock { $0 = LegacyImportRevision.current }
+
+                case nil:
+                    break
+                }
                 return .none
 
             case .importButtonTapped:
-                logger.info("Import again tapped in the reimport banner")
+                logger.info("Import tapped in the banner", metadata: ["form": "\(state.form.map { "\($0)" } ?? "none")"])
                 return .send(.delegate(.importAreaRequested))
 
             case let .previousVersionChecked(found):
                 state.previousVersionFound = found
                 return .none
 
+            case let .previousVersionReadingsChecked(found):
+                state.previousVersionHasReadings = found
+                if found {
+                    logger.info("First import banner shown")
+                }
+                return .none
+
             case .task:
                 // Every appearance of the meters tab sends this; most devices have nothing to ask, and
                 // one that never imported must not search the file system each time.
-                guard state.asksToImportAgain, state.hasImportedReadings else { return .none }
+                if state.asksToImportAgain, state.hasImportedReadings {
+                    return .run { send in
+                        await send(.previousVersionChecked(found: LegacyImportFeature.previousVersionDataExists()))
+                    }
+                }
+                guard state.asksForFirstImport, !state.hasCheckedForFirstImport else { return .none }
+                state.hasCheckedForFirstImport = true
                 return .run { send in
-                    await send(.previousVersionChecked(found: LegacyImportFeature.previousVersionDataExists()))
+                    await send(.previousVersionReadingsChecked(found: LegacyImportFeature.previousVersionHasReadings()))
                 }
             }
         }
@@ -353,16 +417,36 @@ struct ImportedReadingsRequest: FetchKeyRequest {
 struct ReimportBannerSection: View {
     let store: StoreOf<ReimportBannerFeature>
 
+    private var title: Text {
+        switch store.form {
+        case .firstImport:
+            Text("Data From the Previous Version", bundle: .module)
+
+        case .importAgain, nil:
+            Text("Readings May Be Missing", bundle: .module)
+        }
+    }
+
+    private var message: Text {
+        switch store.form {
+        case .firstImport:
+            Text("Your meters and readings from the previous version are still on this device. Import them to see them here.", bundle: .module)
+
+        case .importAgain, nil:
+            Text(
+                "An import with an earlier version may have left out the readings after a meter replacement. Importing again adds everything that is missing, meters and readings deleted since the last import included.",
+                bundle: .module
+            )
+        }
+    }
+
     var body: some View {
         if store.isVisible {
             Section {
                 VStack(alignment: .leading, spacing: 6) {
-                    Label { Text("Readings May Be Missing", bundle: .module) } icon: { Image(systemName: "tray.and.arrow.down") }
+                    Label { title } icon: { Image(systemName: "tray.and.arrow.down") }
                         .labelStyle(.tintedIcon)
-                    Text(
-                        "An import with an earlier version may have left out the readings after a meter replacement. Importing again adds everything that is missing, meters and readings deleted since the last import included.",
-                        bundle: .module
-                    )
+                    message
                     .font(.footnote)
                     .foregroundStyle(.secondary)
                     // Borderless, or a tap anywhere in the row triggers both buttons.
@@ -370,7 +454,13 @@ struct ReimportBannerSection: View {
                         Button {
                             store.send(.importButtonTapped)
                         } label: {
-                            Text("Import Again", bundle: .module)
+                            switch store.form {
+                            case .firstImport:
+                                Text("Import", bundle: .module)
+
+                            case .importAgain, nil:
+                                Text("Import Again", bundle: .module)
+                            }
                         }
                         Spacer()
                         Button {

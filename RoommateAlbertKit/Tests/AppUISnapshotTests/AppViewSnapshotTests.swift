@@ -49,6 +49,23 @@
                 assertScreen(MetersView(store: try Self.reimportBannerStore()), locale: "de_DE")
             }
 
+            @Test func metersWithTheFirstImportBanner() {
+                assertScreen(MetersView(store: Self.firstImportBannerStore()))
+            }
+
+            @Test func metersWithTheFirstImportBannerInGerman() {
+                assertScreen(MetersView(store: Self.firstImportBannerStore()), locale: "de_DE")
+            }
+
+            @Test func emptyMetersWithTheFirstImportBannerInGerman() throws {
+                let view = try withDependencies {
+                    try $0.bootstrapDatabase(at: "empty")
+                } operation: {
+                    MetersView(store: Self.firstImportBannerStore())
+                }
+                assertScreen(view, locale: "de_DE")
+            }
+
             @Test func meterForm() {
                 assertScreen(
                     MeterFormView(store: Store(initialState: MeterFormFeature.State(firstRegisterID: UUID(0))) { MeterFormFeature() })
@@ -569,6 +586,13 @@
                 } withDependencies: {
                     $0[LegacyImporter.self].previousVersionData = { previousVersion }
                 }
+            }
+
+            /// The meters of someone who never imported while the previous version's data holds readings.
+            private static func firstImportBannerStore() -> StoreOf<MetersFeature> {
+                var state = MetersFeature.State()
+                state.reimportBanner.previousVersionHasReadings = true
+                return Store(initialState: state) { MetersFeature() }
             }
 
             private static func meterReplacementState() throws -> MeterSwapFeature.State {

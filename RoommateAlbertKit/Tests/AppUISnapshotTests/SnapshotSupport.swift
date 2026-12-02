@@ -25,6 +25,7 @@
             $0[CloudSyncClient.self].isSynchronizing = { .finished }
             // The introduction looks for the previous version's data at launch; a simulator has none.
             $0[LegacyImporter.self].previousVersionData = { PreviousVersionData() }
+            $0[LegacyImporter.self].previousVersionHasReadings = { false }
         },
         .snapshots(record: .missing)
     )

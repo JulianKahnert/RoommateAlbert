@@ -1,56 +1,6 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "“%@” is created with this device, its readings and photos. The tariffs stay with “%@”." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "„%1$@“ entsteht mit diesem Gerät, seinen Ständen und Fotos. Die Tarife bleiben bei „%2$@“."
-          }
-        }
-      }
-    },
-    "“%@” is deleted after its devices, readings, photos and tariffs move to “%@”." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "„%1$@“ wird gelöscht, nachdem seine Geräte, Stände, Fotos und Tarife zu „%2$@“ gewandert sind."
-          }
-        }
-      }
-    },
-    "“Import Backup” takes a backup of this version and adds what is missing here. “Choose File or Folder” takes a JSON backup, an export folder or its RoommateAlbert-datapoints.json, a CSV export, or private.sqlite of the previous version." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "„Backup importieren“ nimmt ein Backup dieser Version und ergänzt, was hier fehlt. „Datei oder Ordner wählen“ nimmt ein JSON-Backup, einen Exportordner oder seine RoommateAlbert-datapoints.json, einen CSV-Export oder die private.sqlite der vorherigen Version."
-          }
-        }
-      }
-    },
-    "/ month" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "/ Monat"
-          }
-        }
-      }
-    },
-    "%@ · %@" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$@ · %2$@"
-          }
-        }
-      }
-    },
     "%@ 2" : {
       "localizations" : {
         "de" : {
@@ -72,6 +22,7 @@
       }
     },
     "%@ free" : {
+      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -111,6 +62,16 @@
         }
       }
     },
+    "%@ · %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
     "%@: %@ credit per %@" : {
       "localizations" : {
         "de" : {
@@ -137,6 +98,46 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@: kein Preis"
+          }
+        }
+      }
+    },
+    "%lld Questions" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Frage"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Fragen"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Question"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Questions"
+                }
+              }
+            }
           }
         }
       }
@@ -481,46 +482,6 @@
         }
       }
     },
-    "%lld Questions" : {
-      "localizations" : {
-        "de" : {
-          "variations" : {
-            "plural" : {
-              "one" : {
-                "stringUnit" : {
-                  "state" : "translated",
-                  "value" : "%lld Frage"
-                }
-              },
-              "other" : {
-                "stringUnit" : {
-                  "state" : "translated",
-                  "value" : "%lld Fragen"
-                }
-              }
-            }
-          }
-        },
-        "en" : {
-          "variations" : {
-            "plural" : {
-              "one" : {
-                "stringUnit" : {
-                  "state" : "translated",
-                  "value" : "%lld Question"
-                }
-              },
-              "other" : {
-                "stringUnit" : {
-                  "state" : "translated",
-                  "value" : "%lld Questions"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
     "%lld readings are deleted with the meter." : {
       "localizations" : {
         "de" : {
@@ -667,6 +628,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld zu prüfen · %@"
+          }
+        }
+      }
+    },
+    "/ month" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "/ Monat"
           }
         }
       }
@@ -902,46 +874,6 @@
         }
       }
     },
-    "Add a meter" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zähler hinzufügen"
-          }
-        }
-      }
-    },
-    "Add a meter with a photo, and readings in new photos of it are found for you." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lege einen Zähler mit Foto an, dann findet die App seine Stände in neuen Fotos."
-          }
-        }
-      }
-    },
-    "Add a tariff to a meter to see what its consumption costs." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lege für einen Zähler einen Tarif an, um zu sehen, was sein Verbrauch kostet."
-          }
-        }
-      }
-    },
-    "Add as Another Meter" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Als weiteren Zähler hinzufügen"
-          }
-        }
-      }
-    },
     "Add Meter" : {
       "localizations" : {
         "de" : {
@@ -992,6 +924,46 @@
         }
       }
     },
+    "Add a meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zähler hinzufügen"
+          }
+        }
+      }
+    },
+    "Add a meter with a photo, and readings in new photos of it are found for you." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lege einen Zähler mit Foto an, dann findet die App seine Stände in neuen Fotos."
+          }
+        }
+      }
+    },
+    "Add a tariff to a meter to see what its consumption costs." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lege für einen Zähler einen Tarif an, um zu sehen, was sein Verbrauch kostet."
+          }
+        }
+      }
+    },
+    "Add as Another Meter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als weiteren Zähler hinzufügen"
+          }
+        }
+      }
+    },
     "Added" : {
       "localizations" : {
         "de" : {
@@ -1012,16 +984,6 @@
         }
       }
     },
-    "after %@" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "nach %@"
-          }
-        }
-      }
-    },
     "All Data Deleted" : {
       "localizations" : {
         "de" : {
@@ -1038,6 +1000,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Alle deine Zähler"
+          }
+        }
+      }
+    },
+    "Allow Access" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zugriff erlauben"
           }
         }
       }
@@ -1122,6 +1094,16 @@
         }
       }
     },
+    "At night, while your device charges, Roommate Albert also searches for new meter photos." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nachts, während dein Gerät lädt, sucht Roommate Albert außerdem nach neuen Zählerfotos."
+          }
+        }
+      }
+    },
     "Automatic Backups" : {
       "localizations" : {
         "de" : {
@@ -1162,6 +1144,16 @@
         }
       }
     },
+    "Backed up first (Files app):" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorher gesichert (Dateien-App):"
+          }
+        }
+      }
+    },
     "Backup" : {
       "localizations" : {
         "de" : {
@@ -1192,22 +1184,22 @@
         }
       }
     },
-    "Base fee %@ per month" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Grundgebühr %@ pro Monat"
-          }
-        }
-      }
-    },
     "Base Fee per Month" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Grundgebühr pro Monat"
+          }
+        }
+      }
+    },
+    "Base fee %@ per month" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grundgebühr %@ pro Monat"
           }
         }
       }
@@ -1222,42 +1214,12 @@
         }
       }
     },
-    "before %@" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "vor %@"
-          }
-        }
-      }
-    },
-    "Backed up first (Files app):" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vorher gesichert (Dateien-App):"
-          }
-        }
-      }
-    },
     "Before every import, the app backs up the data on this device to the Backups folder, which you find in the Files app under On My iPhone > Roommate Albert." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vor jedem Import sichert die App die Daten auf diesem Gerät im Ordner Backups, den du in der Dateien-App unter Auf meinem iPhone > Roommate Albert findest."
-          }
-        }
-      }
-    },
-    "between %@ and %@" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "zwischen %1$@ und %2$@"
           }
         }
       }
@@ -1352,46 +1314,6 @@
         }
       }
     },
-    "Register chosen by history" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zählwerk nach Verlauf gewählt"
-          }
-        }
-      }
-    },
-    "This meter has several registers. Choose the one this photo shows." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dieser Zähler hat mehrere Zählwerke. Wähle das, das dieses Foto zeigt."
-          }
-        }
-      }
-    },
-    "Choose a meter." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wähle einen Zähler."
-          }
-        }
-      }
-    },
-    "Choose a register." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wähle ein Zählwerk."
-          }
-        }
-      }
-    },
     "Choose File or Folder" : {
       "localizations" : {
         "de" : {
@@ -1428,6 +1350,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zählwerk auswählen"
+          }
+        }
+      }
+    },
+    "Choose a meter." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle einen Zähler."
+          }
+        }
+      }
+    },
+    "Choose a register." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle ein Zählwerk."
           }
         }
       }
@@ -1583,6 +1525,7 @@
       }
     },
     "Costs and statistics" : {
+      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -1702,6 +1645,16 @@
         }
       }
     },
+    "Data From the Previous Version" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daten der alten Version gefunden"
+          }
+        }
+      }
+    },
     "Data from the previous version found" : {
       "localizations" : {
         "de" : {
@@ -1738,16 +1691,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nachkommastellen"
-          }
-        }
-      }
-    },
-    "Delete “%@”?" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "„%@“ löschen?"
           }
         }
       }
@@ -1818,6 +1761,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Diesen Tarif löschen?"
+          }
+        }
+      }
+    },
+    "Delete “%@”?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ löschen?"
           }
         }
       }
@@ -2012,6 +1965,16 @@
         }
       }
     },
+    "Enter Reading" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stand eintragen"
+          }
+        }
+      }
+    },
     "Enter a name for the Meter, e.g. Basement electricity." : {
       "localizations" : {
         "de" : {
@@ -2038,16 +2001,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gib einen gültigen Stand ein."
-          }
-        }
-      }
-    },
-    "Enter Reading" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stand eintragen"
           }
         }
       }
@@ -2202,16 +2155,6 @@
         }
       }
     },
-    "from %@" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ab %@"
-          }
-        }
-      }
-    },
     "From %@" : {
       "localizations" : {
         "de" : {
@@ -2292,12 +2235,32 @@
         }
       }
     },
+    "HT, NT or Total" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HT, NT oder Gesamt"
+          }
+        }
+      }
+    },
     "Heat" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Wärme"
+          }
+        }
+      }
+    },
+    "Hide" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausblenden"
           }
         }
       }
@@ -2313,112 +2276,12 @@
         }
       }
     },
-    "Hide" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ausblenden"
-          }
-        }
-      }
-    },
     "Hot Water" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Warmwasser"
-          }
-        }
-      }
-    },
-    "HT, NT or Total" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HT, NT oder Gesamt"
-          }
-        }
-      }
-    },
-    "iCloud" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud"
-          }
-        }
-      }
-    },
-    "iCloud cannot be reached right now, so nothing was deleted. Try again later." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud ist gerade nicht erreichbar, deshalb wurde nichts gelöscht. Versuch es später noch einmal."
-          }
-        }
-      }
-    },
-    "iCloud could not be reached." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud ist nicht erreichbar."
-          }
-        }
-      }
-    },
-    "iCloud is not checked while sync is off." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bei ausgeschalteter Synchronisierung wird iCloud nicht abgeglichen."
-          }
-        }
-      }
-    },
-    "iCloud is restricted on this device." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud ist auf diesem Gerät eingeschränkt."
-          }
-        }
-      }
-    },
-    "iCloud is temporarily unavailable." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud ist vorübergehend nicht verfügbar."
-          }
-        }
-      }
-    },
-    "iCloud sync" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud-Synchronisierung"
-          }
-        }
-      }
-    },
-    "iCloud Sync" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud-Sync"
           }
         }
       }
@@ -2840,22 +2703,32 @@
         }
       }
     },
-    "Meter photo" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zählerfoto"
-          }
-        }
-      }
-    },
     "Meter Readings" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zählerstände"
+          }
+        }
+      }
+    },
+    "Meter Replacement" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählerwechsel"
+          }
+        }
+      }
+    },
+    "Meter photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählerfoto"
           }
         }
       }
@@ -2886,16 +2759,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zähler getauscht am %@"
-          }
-        }
-      }
-    },
-    "Meter Replacement" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zählerwechsel"
           }
         }
       }
@@ -2991,6 +2854,7 @@
       }
     },
     "Multiple meters" : {
+      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -3040,16 +2904,6 @@
         }
       }
     },
-    "New photos in your library are compared with these to find readings of this meter." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Neue Fotos in deiner Mediathek werden mit diesen verglichen, um Stände dieses Zählers zu finden."
-          }
-        }
-      }
-    },
     "New Register" : {
       "localizations" : {
         "de" : {
@@ -3066,6 +2920,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Neuer Tarif"
+          }
+        }
+      }
+    },
+    "New photos in your library are compared with these to find readings of this meter." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Fotos in deiner Mediathek werden mit diesen verglichen, um Stände dieses Zählers zu finden."
           }
         }
       }
@@ -3110,6 +2974,76 @@
         }
       }
     },
+    "No Legible Number" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne lesbare Nummer"
+          }
+        }
+      }
+    },
+    "No Meters" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Zähler"
+          }
+        }
+      }
+    },
+    "No Photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Foto"
+          }
+        }
+      }
+    },
+    "No Readings Yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Zählerstände"
+          }
+        }
+      }
+    },
+    "No Serial Number" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Zählernummer"
+          }
+        }
+      }
+    },
+    "No Tariffs Yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Tarife"
+          }
+        }
+      }
+    },
+    "No Value Read" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Wert gelesen"
+          }
+        }
+      }
+    },
     "No data of the previous version was found on this device." : {
       "localizations" : {
         "de" : {
@@ -3146,36 +3080,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Keine Einträge ab dem Wechsel."
-          }
-        }
-      }
-    },
-    "No Legible Number" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ohne lesbare Nummer"
-          }
-        }
-      }
-    },
-    "No Meters" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keine Zähler"
-          }
-        }
-      }
-    },
-    "No Photo" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kein Foto"
           }
         }
       }
@@ -3220,52 +3124,12 @@
         }
       }
     },
-    "No Readings Yet" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Noch keine Zählerstände"
-          }
-        }
-      }
-    },
     "No serial number" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Keine Zählernummer"
-          }
-        }
-      }
-    },
-    "No Serial Number" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ohne Zählernummer"
-          }
-        }
-      }
-    },
-    "No Tariffs Yet" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Noch keine Tarife"
-          }
-        }
-      }
-    },
-    "No Value Read" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kein Wert gelesen"
           }
         }
       }
@@ -3740,22 +3604,22 @@
         }
       }
     },
-    "Reference photo" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Referenzfoto"
-          }
-        }
-      }
-    },
     "Reference Photos" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Referenzfotos"
+          }
+        }
+      }
+    },
+    "Reference photo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referenzfoto"
           }
         }
       }
@@ -3780,6 +3644,16 @@
         }
       }
     },
+    "Register chosen by history" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählwerk nach Verlauf gewählt"
+          }
+        }
+      }
+    },
     "Registers" : {
       "localizations" : {
         "de" : {
@@ -3796,16 +3670,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Verwerfen"
-          }
-        }
-      }
-    },
-    "Remove “%@”?" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "„%@“ entfernen?"
           }
         }
       }
@@ -3836,6 +3700,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Wert entfernen"
+          }
+        }
+      }
+    },
+    "Remove “%@”?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ entfernen?"
           }
         }
       }
@@ -3950,6 +3824,16 @@
         }
       }
     },
+    "Roommate Albert needs access to your photos to find meter readings in them." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Roommate Albert braucht Zugriff auf deine Fotos, um darin Zählerstände zu finden."
+          }
+        }
+      }
+    },
     "Roommate Albert only sees the photos you selected. Meter photos outside that selection are not found." : {
       "localizations" : {
         "de" : {
@@ -4006,6 +3890,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fotos durchsuchen"
+          }
+        }
+      }
+    },
+    "Search Photos needs access to your photos." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„Fotos durchsuchen“ braucht Zugriff auf deine Fotos."
           }
         }
       }
@@ -4330,6 +4224,16 @@
         }
       }
     },
+    "Sync Now" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jetzt synchronisieren"
+          }
+        }
+      }
+    },
     "Sync failed" : {
       "localizations" : {
         "de" : {
@@ -4370,16 +4274,6 @@
         }
       }
     },
-    "Sync Now" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jetzt synchronisieren"
-          }
-        }
-      }
-    },
     "Sync with iCloud" : {
       "localizations" : {
         "de" : {
@@ -4400,22 +4294,22 @@
         }
       }
     },
-    "Take a photo of your meter as usual. Roommate Albert finds it in your library and reads the value." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fotografiere deinen Zähler wie gewohnt. Roommate Albert findet das Foto in deiner Mediathek und liest den Stand ab."
-          }
-        }
-      }
-    },
     "Take Photo" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Foto aufnehmen"
+          }
+        }
+      }
+    },
+    "Take a photo of your meter as usual. Roommate Albert finds it in your library and reads the value." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotografiere deinen Zähler wie gewohnt. Roommate Albert findet das Foto in deiner Mediathek und liest den Stand ab."
           }
         }
       }
@@ -4500,22 +4394,22 @@
         }
       }
     },
-    "The backup before the import could not be saved: %@" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Das Backup vor dem Import ließ sich nicht speichern: %@"
-          }
-        }
-      }
-    },
     "The CSV holds every reading with its meter, register, serial number and the price per unit in force, without photos. The ZIP holds the photos of all readings and the same CSV." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Die CSV-Datei enthält jeden Stand mit Zähler, Register, Seriennummer und dem damals gültigen Preis pro Einheit, ohne Fotos. Die ZIP-Datei enthält die Fotos aller Stände und dieselbe CSV-Datei."
+          }
+        }
+      }
+    },
+    "The backup before the import could not be saved: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Backup vor dem Import ließ sich nicht speichern: %@"
           }
         }
       }
@@ -4700,6 +4594,16 @@
         }
       }
     },
+    "The search ended early. Search Photos picks up where it stopped, and so does tonight's search while your device charges." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Suche wurde vorzeitig beendet. „Fotos durchsuchen“ macht dort weiter, wo sie aufgehört hat, ebenso die Suche heute Nacht, während dein Gerät lädt."
+          }
+        }
+      }
+    },
     "The search stopped: %@" : {
       "localizations" : {
         "de" : {
@@ -4800,6 +4704,16 @@
         }
       }
     },
+    "This meter has several registers. Choose the one this photo shows." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieser Zähler hat mehrere Zählwerke. Wähle das, das dieses Foto zeigt."
+          }
+        }
+      }
+    },
     "This register is already used by another value." : {
       "localizations" : {
         "de" : {
@@ -4896,16 +4810,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Unbekannter Zähler"
-          }
-        }
-      }
-    },
-    "until %@" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "bis %@"
           }
         }
       }
@@ -5100,52 +5004,173 @@
         }
       }
     },
-    "Allow Access" : {
+    "Your meters and readings from the previous version are still on this device. Import them to see them here." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zugriff erlauben"
+            "value" : "Deine Zähler und Stände aus der alten Version liegen noch auf diesem Gerät. Importiere sie, um sie hier zu sehen."
           }
         }
       }
     },
-    "Search Photos needs access to your photos." : {
+    "after %@" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "„Fotos durchsuchen“ braucht Zugriff auf deine Fotos."
+            "value" : "nach %@"
           }
         }
       }
     },
-    "Roommate Albert needs access to your photos to find meter readings in them." : {
+    "before %@" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Roommate Albert braucht Zugriff auf deine Fotos, um darin Zählerstände zu finden."
+            "value" : "vor %@"
           }
         }
       }
     },
-    "The search ended early. Search Photos picks up where it stopped, and so does tonight's search while your device charges." : {
+    "between %@ and %@" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Die Suche wurde vorzeitig beendet. „Fotos durchsuchen“ macht dort weiter, wo sie aufgehört hat, ebenso die Suche heute Nacht, während dein Gerät lädt."
+            "value" : "zwischen %1$@ und %2$@"
           }
         }
       }
     },
-    "At night, while your device charges, Roommate Albert also searches for new meter photos." : {
+    "from %@" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nachts, während dein Gerät lädt, sucht Roommate Albert außerdem nach neuen Zählerfotos."
+            "value" : "ab %@"
+          }
+        }
+      }
+    },
+    "iCloud" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud"
+          }
+        }
+      }
+    },
+    "iCloud Sync" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud-Sync"
+          }
+        }
+      }
+    },
+    "iCloud cannot be reached right now, so nothing was deleted. Try again later." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud ist gerade nicht erreichbar, deshalb wurde nichts gelöscht. Versuch es später noch einmal."
+          }
+        }
+      }
+    },
+    "iCloud could not be reached." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud ist nicht erreichbar."
+          }
+        }
+      }
+    },
+    "iCloud is not checked while sync is off." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei ausgeschalteter Synchronisierung wird iCloud nicht abgeglichen."
+          }
+        }
+      }
+    },
+    "iCloud is restricted on this device." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud ist auf diesem Gerät eingeschränkt."
+          }
+        }
+      }
+    },
+    "iCloud is temporarily unavailable." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud ist vorübergehend nicht verfügbar."
+          }
+        }
+      }
+    },
+    "iCloud sync" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud-Synchronisierung"
+          }
+        }
+      }
+    },
+    "until %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bis %@"
+          }
+        }
+      }
+    },
+    "“%@” is created with this device, its readings and photos. The tariffs stay with “%@”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%1$@“ entsteht mit diesem Gerät, seinen Ständen und Fotos. Die Tarife bleiben bei „%2$@“."
+          }
+        }
+      }
+    },
+    "“%@” is deleted after its devices, readings, photos and tariffs move to “%@”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%1$@“ wird gelöscht, nachdem seine Geräte, Stände, Fotos und Tarife zu „%2$@“ gewandert sind."
+          }
+        }
+      }
+    },
+    "“Import Backup” takes a backup of this version and adds what is missing here. “Choose File or Folder” takes a JSON backup, an export folder or its RoommateAlbert-datapoints.json, a CSV export, or private.sqlite of the previous version." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„Backup importieren“ nimmt ein Backup dieser Version und ergänzt, was hier fehlt. „Datei oder Ordner wählen“ nimmt ein JSON-Backup, einen Exportordner oder seine RoommateAlbert-datapoints.json, einen CSV-Export oder die private.sqlite der vorherigen Version."
           }
         }
       }

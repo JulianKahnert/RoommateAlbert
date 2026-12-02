@@ -47,10 +47,15 @@ struct AppChapter: DiagnosticsReporting {
 
     func diagnostics() async -> [String: String] {
         let previousStore = applicationSupport.appending(path: "private.sqlite").path(percentEncoded: false)
+        // The revision `LegacyImportFeature` stores after a full import (`AppUI` owns the key); without
+        // it the report cannot tell a device that never imported from one that did.
+        @Dependency(\.defaultAppStorage) var defaults
+        let importRevision = defaults.object(forKey: "legacyImportRevision") as? Int
         var diagnostics = [
             "Version": "\(version) (\(build))",
             "Build Environment": environment.rawValue,
-            "Previous Version Store": FileManager.default.fileExists(atPath: previousStore) ? "present" : "absent"
+            "Previous Version Store": FileManager.default.fileExists(atPath: previousStore) ? "present" : "absent",
+            "Legacy Import Revision": importRevision.map { "\($0)" } ?? "none"
         ]
         @Dependency(\.defaultDatabase) var database
         do {
