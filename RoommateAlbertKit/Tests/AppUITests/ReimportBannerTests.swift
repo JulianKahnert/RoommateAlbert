@@ -68,17 +68,126 @@ extension AppUISuite {
             #expect(!store.state.isVisible)
         }
 
-        @Test func staysHiddenWithoutImportedReadingsAndDoesNotLookForThePreviousVersionsData() async {
-            // The seed's readings were entered by hand or confirmed from photos.
+        @Test func staysHiddenWithoutImportedReadingsAndOnlyAsksTheFirstImportQuestion() async {
+            // The seed's readings were entered by hand or confirmed from photos. Only the first form's
+            // question is asked: `previousVersionData` stays unimplemented.
             var state = ReimportBannerFeature.State()
             state.previousVersionFound = true
             let store = TestStore(initialState: state) {
                 ReimportBannerFeature()
+            } withDependencies: {
+                $0[LegacyImporter.self].previousVersionHasReadings = { false }
             }
 
             #expect(!store.state.isVisible)
-            // A device that never imported has nothing to ask: `previousVersionData` stays unimplemented.
+            await store.send(.task) {
+                $0.hasCheckedForFirstImport = true
+            }
+            await store.receive(\.previousVersionReadingsChecked)
+            #expect(!store.state.isVisible)
+        }
+
+        @Test func firstImportShowsWithoutAnImportWhenThePreviousVersionHasReadings() async {
+            let store = TestStore(initialState: ReimportBannerFeature.State()) {
+                ReimportBannerFeature()
+            } withDependencies: {
+                $0[LegacyImporter.self].previousVersionHasReadings = { true }
+            }
+
+            #expect(store.state.form == nil)
+            await store.send(.task) {
+                $0.hasCheckedForFirstImport = true
+            }
+            await store.receive(\.previousVersionReadingsChecked) {
+                $0.previousVersionHasReadings = true
+            }
+            #expect(store.state.form == .firstImport)
+        }
+
+        @Test func firstImportSearchesAtMostOncePerLaunch() async {
+            let searches = LockIsolated(0)
+            let store = TestStore(initialState: ReimportBannerFeature.State()) {
+                ReimportBannerFeature()
+            } withDependencies: {
+                $0[LegacyImporter.self].previousVersionHasReadings = {
+                    searches.withValue { $0 += 1 }
+                    return false
+                }
+            }
+
+            await store.send(.task) {
+                $0.hasCheckedForFirstImport = true
+            }
+            await store.receive(\.previousVersionReadingsChecked)
+            // The meters tab appears again: nothing is looked for.
             await store.send(.task)
+            await store.send(.task)
+            #expect(searches.value == 1)
+        }
+
+        @Test func firstImportStaysHiddenAfterAnImport() async {
+            @Shared(.legacyImportRevision) var stored
+            $stored.withLock { $0 = LegacyImportRevision.current }
+            var state = ReimportBannerFeature.State()
+            state.previousVersionHasReadings = true
+            let store = TestStore(initialState: state) {
+                ReimportBannerFeature()
+            }
+
+            #expect(store.state.form == nil)
+            // Nothing to ask: neither search is implemented.
+            await store.send(.task)
+        }
+
+        @Test func firstImportStaysHiddenOnceTheUserHidIt() async {
+            @Shared(.firstImportBannerDismissed) var dismissed
+            $dismissed.withLock { $0 = true }
+            var state = ReimportBannerFeature.State()
+            state.previousVersionHasReadings = true
+            let store = TestStore(initialState: state) {
+                ReimportBannerFeature()
+            }
+
+            #expect(store.state.form == nil)
+            await store.send(.task)
+        }
+
+        @Test func hidingTheFirstImportFormKeepsItHiddenAndLeavesTheReimportHintAlone() async {
+            var state = ReimportBannerFeature.State()
+            state.previousVersionHasReadings = true
+            let store = TestStore(initialState: state) {
+                ReimportBannerFeature()
+            }
+            #expect(store.state.form == .firstImport)
+
+            await store.send(.hideButtonTapped) {
+                $0.$isFirstImportDismissed.withLock { $0 = true }
+            }
+            #expect(!store.state.isVisible)
+            #expect(store.state.dismissedRevision == nil)
+            #expect(store.state.importRevision == nil)
+        }
+
+        @Test func firstImportOpensTheImportAreaAndASuccessfulImportHidesIt() async {
+            var state = AppFeature.State()
+            state.intro = nil
+            state.meters.reimportBanner.previousVersionHasReadings = true
+            let store = TestStore(initialState: state) {
+                AppFeature()
+            }
+            #expect(store.state.meters.reimportBanner.form == .firstImport)
+
+            await store.send(\.meters.reimportBanner.importButtonTapped)
+            await store.receive(\.meters.reimportBanner.delegate.importAreaRequested) {
+                $0.selectedTab = .settings
+                $0.settings.path = [.legacyImport]
+            }
+            let report = ImportReport(meters: ImportReport.Counts(inserted: 1), readings: ImportReport.Counts(inserted: 12))
+            await store.send(\.settings.legacyImport.importResponse, (.success(report), onlyTariffs: false, importBackup: Self.backupFile)) {
+                $0.settings.legacyImport.$importRevision.withLock { $0 = LegacyImportRevision.current }
+                $0.settings.legacyImport.destination = .report(LegacyImportReportFeature.State(report: report, importBackup: Self.backupFile))
+            }
+            #expect(!store.state.meters.reimportBanner.isVisible)
         }
 
         @Test func hidingItKeepsItHiddenWithoutCountingAsAnImport() async throws {

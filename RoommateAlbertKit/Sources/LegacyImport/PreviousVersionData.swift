@@ -42,6 +42,28 @@ public struct PreviousVersionData: Equatable, Sendable {
 }
 
 extension PreviousVersionData {
+    /// Whether the data holds at least one reading, which a file's existence does not say: a store
+    /// and every backup can be empty, 42 bytes each. The newest automatic backup answers first, a JSON
+    /// file without photos; when it is empty, unreadable or missing, the store's datapoints are counted
+    /// on a copy. Nothing is imported, and a source that cannot be read counts as empty; the log says why.
+    func hasReadings() -> Bool {
+        let logger = LegacyImportLog.logger
+        if let backup = automaticBackups.first {
+            do {
+                if try !JSONBackupSource(url: backup.url).read().datapoints.isEmpty { return true }
+            } catch {
+                logger.error("Reading the newest automatic backup failed", error: error, metadata: errorMetadata(error))
+            }
+        }
+        guard let store else { return false }
+        do {
+            return try CoreDataStoreSource(url: store.url).datapointCount() > 0
+        } catch {
+            logger.error("Counting the previous version's readings failed", error: error, metadata: errorMetadata(error))
+            return false
+        }
+    }
+
     /// Looks in `containerDirectory` for the store and in `documentsDirectory` for the backups.
     /// A folder that cannot be read counts as empty; the log says why.
     static func find(containerDirectory: URL, documentsDirectory: URL) -> PreviousVersionData {

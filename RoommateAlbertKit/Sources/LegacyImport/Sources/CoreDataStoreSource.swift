@@ -14,6 +14,19 @@ public struct CoreDataStoreSource: LegacySource {
         self.url = url
     }
 
+    /// How many datapoints (readings) the store holds, counted on the same copy ``read()`` uses, so
+    /// the original stays as it is. No photo, meter or tariff is decoded.
+    public func datapointCount() throws -> Int {
+        let copy = try temporaryCopy()
+        defer { try? FileManager.default.removeItem(at: copy.deletingLastPathComponent()) }
+        let database = try DatabaseQueue(path: copy.path(percentEncoded: false))
+        let count = try database.read { db in
+            try #sql("SELECT COUNT(*) FROM \(StoreDatapoint.self)", as: Int.self).fetchOne(db) ?? 0
+        }
+        try database.close()
+        return count
+    }
+
     public func read() throws -> LegacyExport {
         let copy = try temporaryCopy()
         // Best effort: the system purges its temporary items anyway.
