@@ -78,7 +78,7 @@ Whoever builds a work package changes only their own targets. `Package.swift`, t
 
 ## Where things are
 
-- [CODING_STANDARDS.md](CODING_STANDARDS.md): the code rules, the shared ones linked from it and this repo's own. Read it before writing code.
+- [CODING_STANDARDS.md](CODING_STANDARDS.md): the code rules of this repo; shared standards are not part of it. Read it before writing code.
 - More on how the features work: the maintainer's private notes, which are not part of this repository. Without them (a cloud session, CI, a contributor's checkout), go on without.
 
 ## Agent docs

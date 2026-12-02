@@ -2,17 +2,7 @@
 
 What code in this repo has to look like. Read it before writing code; a reviewer checks a diff against it.
 
-Shared standards: [docs/coding-standards/readme.md](docs/coding-standards/readme.md). The folder is a generated copy of the standards kept in the maintainer's private notes; edit them there, never here.
-
-<!-- BEGIN shared file list: written by sync-coding-standards.py -->
-- [`docs/coding-standards/general.md`](docs/coding-standards/general.md)
-- [`docs/coding-standards/logging.md`](docs/coding-standards/logging.md)
-- [`docs/coding-standards/macos-design.md`](docs/coding-standards/macos-design.md)
-- [`docs/coding-standards/readme.md`](docs/coding-standards/readme.md)
-- [`docs/coding-standards/swift-deprecations.md`](docs/coding-standards/swift-deprecations.md)
-- [`docs/coding-standards/swift-testing.md`](docs/coding-standards/swift-testing.md)
-- [`docs/coding-standards/swift.md`](docs/coding-standards/swift.md)
-<!-- END shared file list -->
+Shared coding standards are maintained in the maintainer's knowledge base and are not part of this repository.
 
 How the features behave, as opposed to how the code has to look, is in the project's folder in the knowledge base, under `references/`.
 
